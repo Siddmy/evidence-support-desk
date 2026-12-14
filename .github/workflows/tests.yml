@@ -1,0 +1,30 @@
+# Not yet run on GitHub: this workflow has only been checked by running the same commands locally.
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    env:
+      SUPPORTDESK_DISABLE_EMBEDDINGS: "1"
+      SUPPORTDESK_DISABLE_MLFLOW: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Lint
+        run: ruff check .
+      - name: Validate corpus and build index manifest
+        run: python scripts/build_index.py
+      - name: Run tests (the embedding test skips itself because the optional model is not installed)
+        run: python -m pytest

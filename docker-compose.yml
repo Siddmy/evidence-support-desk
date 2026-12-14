@@ -1,0 +1,9 @@
+# UNTESTED: not built or run yet. See Dockerfile.
+services:
+  support-desk:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SUPPORTDESK_DISABLE_EMBEDDINGS: "1"
+    restart: unless-stopped
