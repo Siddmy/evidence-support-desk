@@ -1,0 +1,211 @@
+{
+  "tuned_on": "data/eval/dev.jsonl",
+  "n_dev_questions": 75,
+  "objective": "end_to_end_accuracy",
+  "grid": {
+    "min_score": [
+      0.04,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22,
+      0.24,
+      0.26,
+      0.28,
+      0.3,
+      0.32,
+      0.34,
+      0.36,
+      0.38,
+      0.4,
+      0.42,
+      0.44,
+      0.46,
+      0.48,
+      0.5,
+      0.52,
+      0.54,
+      0.56,
+      0.58,
+      0.6
+    ],
+    "min_margin": [
+      0.0,
+      0.005,
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.15
+    ],
+    "stale_delta": [
+      0.0,
+      0.01,
+      0.02,
+      0.05
+    ],
+    "min_terms": [
+      1,
+      2,
+      3
+    ]
+  },
+  "systems": {
+    "bm25": {
+      "weights": {
+        "bm25": 1.0
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.1,
+        "min_margin": 0.06,
+        "stale_delta": 0.0,
+        "min_terms": 3
+      },
+      "dev_end_to_end_accuracy": 0.6933,
+      "dev_recall_at_3": 0.7719,
+      "dev_mrr": 0.7299,
+      "tied_threshold_settings": 6,
+      "weight_settings_tried": 1
+    },
+    "tfidf_word": {
+      "weights": {
+        "tfidf_word": 1.0
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.16,
+        "min_margin": 0.03,
+        "stale_delta": 0.0,
+        "min_terms": 3
+      },
+      "dev_end_to_end_accuracy": 0.68,
+      "dev_recall_at_3": 0.807,
+      "dev_mrr": 0.7401,
+      "tied_threshold_settings": 2,
+      "weight_settings_tried": 1
+    },
+    "tfidf_char": {
+      "weights": {
+        "tfidf_char": 1.0
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.32,
+        "min_margin": 0.05,
+        "stale_delta": 0.0,
+        "min_terms": 1
+      },
+      "dev_end_to_end_accuracy": 0.6667,
+      "dev_recall_at_3": 0.8596,
+      "dev_mrr": 0.7827,
+      "tied_threshold_settings": 11,
+      "weight_settings_tried": 1
+    },
+    "hybrid_tfidf": {
+      "weights": {
+        "tfidf_word": 0.5,
+        "tfidf_char": 0.5
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.2,
+        "min_margin": 0.005,
+        "stale_delta": 0.0,
+        "min_terms": 3
+      },
+      "dev_end_to_end_accuracy": 0.7333,
+      "dev_recall_at_3": 0.8596,
+      "dev_mrr": 0.8114,
+      "tied_threshold_settings": 1,
+      "weight_settings_tried": 7
+    },
+    "hybrid_rrf": {
+      "weights": {
+        "bm25": 0.5,
+        "tfidf_char": 0.5
+      },
+      "fusion": "rrf",
+      "thresholds": {
+        "min_score": 0.2,
+        "min_margin": 0.005,
+        "stale_delta": 0.0,
+        "min_terms": 3
+      },
+      "dev_end_to_end_accuracy": 0.68,
+      "dev_recall_at_3": 0.8421,
+      "dev_mrr": 0.7626,
+      "tied_threshold_settings": 2,
+      "weight_settings_tried": 3
+    },
+    "hybrid_lsa": {
+      "weights": {
+        "tfidf_word": 0.6,
+        "tfidf_char": 0.2,
+        "lsa": 0.2
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.28,
+        "min_margin": 0.05,
+        "stale_delta": 0.0,
+        "min_terms": 3
+      },
+      "dev_end_to_end_accuracy": 0.72,
+      "dev_recall_at_3": 0.8246,
+      "dev_mrr": 0.787,
+      "tied_threshold_settings": 1,
+      "weight_settings_tried": 6
+    },
+    "embed": {
+      "weights": {
+        "embed": 1.0
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.44,
+        "min_margin": 0.01,
+        "stale_delta": 0.0,
+        "min_terms": 3
+      },
+      "dev_end_to_end_accuracy": 0.8,
+      "dev_recall_at_3": 0.9825,
+      "dev_mrr": 0.902,
+      "tied_threshold_settings": 5,
+      "weight_settings_tried": 1
+    },
+    "hybrid_embed": {
+      "weights": {
+        "bm25": 0.2,
+        "tfidf_char": 0.2,
+        "embed": 0.6
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.34,
+        "min_margin": 0.03,
+        "stale_delta": 0.0,
+        "min_terms": 3
+      },
+      "dev_end_to_end_accuracy": 0.84,
+      "dev_recall_at_3": 0.9649,
+      "dev_mrr": 0.9184,
+      "tied_threshold_settings": 3,
+      "weight_settings_tried": 6
+    }
+  },
+  "selected_system": "hybrid_embed",
+  "fallback_system": "hybrid_tfidf",
+  "selection_rule": "best dev end-to-end accuracy; systems within one dev question of the best are treated as tied and a system without the optional embedding model is preferred among them",
+  "dev_best_system": "hybrid_embed"
+}

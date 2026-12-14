@@ -1,0 +1,337 @@
+{
+  "tuned_on": [
+    "data/eval/dev.jsonl",
+    "data/eval/dev_short_probe.jsonl"
+  ],
+  "n_dev_questions": 75,
+  "n_short_probe_questions": 26,
+  "objective": "expected cost",
+  "cost": {
+    "wrong_answer": 2.0,
+    "abstain_on_answerable": 1.0
+  },
+  "cross_validation": "5 x 5-fold, stratified, seed 20261214",
+  "spelling_normalisation": true,
+  "grid": {
+    "min_score": [
+      0.04,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22,
+      0.24,
+      0.26,
+      0.28,
+      0.3,
+      0.32,
+      0.34,
+      0.36,
+      0.38,
+      0.4,
+      0.42,
+      0.44,
+      0.46,
+      0.48,
+      0.5,
+      0.52,
+      0.54,
+      0.56,
+      0.58,
+      0.6
+    ],
+    "min_margin": [
+      0.0,
+      0.005,
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.15
+    ],
+    "short_min_score": [
+      0.3,
+      0.32,
+      0.34,
+      0.36,
+      0.38,
+      0.4,
+      0.42,
+      0.44,
+      0.46,
+      0.48,
+      0.5,
+      0.52,
+      0.54,
+      0.56,
+      0.58,
+      0.6,
+      0.62,
+      0.64,
+      0.66,
+      0.68,
+      0.7
+    ],
+    "short_min_margin": [
+      0.04,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22,
+      0.24,
+      0.26,
+      0.28,
+      0.3,
+      0.32,
+      0.34,
+      0.36,
+      0.38,
+      0.4
+    ],
+    "stale_delta": [
+      0.0,
+      0.01,
+      0.02,
+      0.05
+    ],
+    "min_terms": [
+      3,
+      2,
+      1
+    ]
+  },
+  "systems": {
+    "bm25": {
+      "weights": {
+        "bm25": 1.0
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.2,
+        "min_margin": 0.12,
+        "stale_delta": 0.0,
+        "min_terms": 2,
+        "short_min_score": 0.5,
+        "short_min_margin": 0.2
+      },
+      "dev_end_to_end_accuracy": 0.6933,
+      "dev_recall_at_3": 0.807,
+      "dev_mrr": 0.7679,
+      "dev_wrong_answers": 2,
+      "dev_abstained_when_should_answer": 21,
+      "short_probe_end_to_end_accuracy": 0.9231,
+      "fit_cost_dev_plus_probe": 27.0,
+      "cv_cost": 36.4,
+      "cv_dev_accuracy": 0.6453,
+      "cv_dev_wrong_answers": 5.6,
+      "tied_threshold_settings": 18,
+      "weight_settings_tried": 1
+    },
+    "tfidf_word": {
+      "weights": {
+        "tfidf_word": 1.0
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.24,
+        "min_margin": 0.08,
+        "stale_delta": 0.0,
+        "min_terms": 2,
+        "short_min_score": 0.3,
+        "short_min_margin": 0.16
+      },
+      "dev_end_to_end_accuracy": 0.64,
+      "dev_recall_at_3": 0.8246,
+      "dev_mrr": 0.7679,
+      "dev_wrong_answers": 3,
+      "dev_abstained_when_should_answer": 24,
+      "short_probe_end_to_end_accuracy": 0.7692,
+      "fit_cost_dev_plus_probe": 36.0,
+      "cv_cost": 41.8,
+      "cv_dev_accuracy": 0.6187,
+      "cv_dev_wrong_answers": 5.6,
+      "tied_threshold_settings": 36,
+      "weight_settings_tried": 1
+    },
+    "tfidf_char": {
+      "weights": {
+        "tfidf_char": 1.0
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.32,
+        "min_margin": 0.05,
+        "stale_delta": 0.0,
+        "min_terms": 2,
+        "short_min_score": 0.36,
+        "short_min_margin": 0.14
+      },
+      "dev_end_to_end_accuracy": 0.68,
+      "dev_recall_at_3": 0.8596,
+      "dev_mrr": 0.7827,
+      "dev_wrong_answers": 1,
+      "dev_abstained_when_should_answer": 23,
+      "short_probe_end_to_end_accuracy": 0.8462,
+      "fit_cost_dev_plus_probe": 29.0,
+      "cv_cost": 32.8,
+      "cv_dev_accuracy": 0.672,
+      "cv_dev_wrong_answers": 2.2,
+      "tied_threshold_settings": 11,
+      "weight_settings_tried": 1
+    },
+    "hybrid_tfidf": {
+      "weights": {
+        "tfidf_word": 0.4,
+        "tfidf_char": 0.6
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.3,
+        "min_margin": 0.03,
+        "stale_delta": 0.0,
+        "min_terms": 2,
+        "short_min_score": 0.32,
+        "short_min_margin": 0.16
+      },
+      "dev_end_to_end_accuracy": 0.7067,
+      "dev_recall_at_3": 0.8596,
+      "dev_mrr": 0.8206,
+      "dev_wrong_answers": 1,
+      "dev_abstained_when_should_answer": 21,
+      "short_probe_end_to_end_accuracy": 0.8462,
+      "fit_cost_dev_plus_probe": 27.0,
+      "cv_cost": 31.6,
+      "cv_dev_accuracy": 0.6907,
+      "cv_dev_wrong_answers": 2.4,
+      "tied_threshold_settings": 15,
+      "weight_settings_tried": 7
+    },
+    "hybrid_rrf": {
+      "weights": {
+        "bm25": 0.7,
+        "tfidf_char": 0.3
+      },
+      "fusion": "rrf",
+      "thresholds": {
+        "min_score": 0.16,
+        "min_margin": 0.12,
+        "stale_delta": 0.0,
+        "min_terms": 2,
+        "short_min_score": 0.42,
+        "short_min_margin": 0.18
+      },
+      "dev_end_to_end_accuracy": 0.6933,
+      "dev_recall_at_3": 0.8246,
+      "dev_mrr": 0.7666,
+      "dev_wrong_answers": 1,
+      "dev_abstained_when_should_answer": 22,
+      "short_probe_end_to_end_accuracy": 0.9231,
+      "fit_cost_dev_plus_probe": 26.0,
+      "cv_cost": 31.6,
+      "cv_dev_accuracy": 0.68,
+      "cv_dev_wrong_answers": 2.6,
+      "tied_threshold_settings": 13,
+      "weight_settings_tried": 3
+    },
+    "hybrid_lsa": {
+      "weights": {
+        "tfidf_word": 0.6,
+        "tfidf_char": 0.2,
+        "lsa": 0.2
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.34,
+        "min_margin": 0.06,
+        "stale_delta": 0.0,
+        "min_terms": 2,
+        "short_min_score": 0.34,
+        "short_min_margin": 0.08
+      },
+      "dev_end_to_end_accuracy": 0.7067,
+      "dev_recall_at_3": 0.8246,
+      "dev_mrr": 0.7987,
+      "dev_wrong_answers": 2,
+      "dev_abstained_when_should_answer": 20,
+      "short_probe_end_to_end_accuracy": 0.9231,
+      "fit_cost_dev_plus_probe": 27.0,
+      "cv_cost": 32.8,
+      "cv_dev_accuracy": 0.6693,
+      "cv_dev_wrong_answers": 4.0,
+      "tied_threshold_settings": 12,
+      "weight_settings_tried": 6
+    },
+    "embed": {
+      "weights": {
+        "embed": 1.0
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.42,
+        "min_margin": 0.12,
+        "stale_delta": 0.0,
+        "min_terms": 2,
+        "short_min_score": 0.44,
+        "short_min_margin": 0.18
+      },
+      "dev_end_to_end_accuracy": 0.8133,
+      "dev_recall_at_3": 0.9825,
+      "dev_mrr": 0.9196,
+      "dev_wrong_answers": 1,
+      "dev_abstained_when_should_answer": 13,
+      "short_probe_end_to_end_accuracy": 0.9231,
+      "fit_cost_dev_plus_probe": 18.0,
+      "cv_cost": 26.0,
+      "cv_dev_accuracy": 0.7733,
+      "cv_dev_wrong_answers": 5.4,
+      "tied_threshold_settings": 2,
+      "weight_settings_tried": 1
+    },
+    "hybrid_embed": {
+      "weights": {
+        "bm25": 0.2,
+        "tfidf_char": 0.2,
+        "embed": 0.6
+      },
+      "fusion": "weighted",
+      "thresholds": {
+        "min_score": 0.34,
+        "min_margin": 0.04,
+        "stale_delta": 0.0,
+        "min_terms": 2,
+        "short_min_score": 0.36,
+        "short_min_margin": 0.22
+      },
+      "dev_end_to_end_accuracy": 0.88,
+      "dev_recall_at_3": 0.9649,
+      "dev_mrr": 0.9272,
+      "dev_wrong_answers": 4,
+      "dev_abstained_when_should_answer": 5,
+      "short_probe_end_to_end_accuracy": 0.9615,
+      "fit_cost_dev_plus_probe": 14.0,
+      "cv_cost": 18.0,
+      "cv_dev_accuracy": 0.856,
+      "cv_dev_wrong_answers": 4.2,
+      "tied_threshold_settings": 4,
+      "weight_settings_tried": 6
+    }
+  },
+  "selected_system": "hybrid_embed",
+  "fallback_system": "hybrid_tfidf",
+  "selection_rule": "lowest cross-validated cost on the tuning data; systems within the cost of one wrong answer of the best are treated as tied and a system without the optional embedding model is preferred among them",
+  "dev_best_system": "hybrid_embed"
+}

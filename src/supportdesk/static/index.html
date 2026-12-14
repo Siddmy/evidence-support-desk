@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence Support Desk</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1c2433;--muted:#5d6b82;--line:#dfe4ee;--brand:#1f4fd8;--brand-soft:#e8eefc;
+--ok:#12805c;--ok-soft:#e3f5ee;--warn:#9a5b00;--warn-soft:#fff3d9;--bad:#b3261e;--bad-soft:#fde8e6;--mark:#fff1a8;--grey-soft:#eceff5}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#14213d;color:#fff;padding:14px 28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header h1{font-size:19px;margin:0;font-weight:650;letter-spacing:.2px}
+header .sub{color:#b9c4dc;font-size:13px}
+header .pill{margin-left:auto;font-size:12px;background:#24365f;border-radius:999px;padding:4px 12px;color:#d6def0}
+nav{background:#fff;border-bottom:1px solid var(--line);padding:0 28px;display:flex;gap:4px}
+nav button{border:0;background:none;padding:12px 16px;font:inherit;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent}
+nav button.active{color:var(--brand);border-bottom-color:var(--brand);font-weight:600}
+main{max-width:1240px;margin:0 auto;padding:22px 28px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+.card h2{font-size:15px;margin:0 0 10px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+textarea{width:100%;min-height:78px;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font:inherit;resize:vertical}
+textarea:focus,select:focus,input:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin-top:10px}
+label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:3px}
+select,input[type=text]{border:1px solid var(--line);border-radius:8px;padding:7px 9px;font:inherit;background:#fff}
+button.primary{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:9px 22px;font:inherit;font-weight:600;cursor:pointer}
+button.primary:disabled{opacity:.55;cursor:wait}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{border:1px solid var(--line);background:#fafbfe;border-radius:999px;padding:4px 11px;font-size:12.5px;cursor:pointer;color:var(--ink)}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.badge{display:inline-block;border-radius:999px;padding:1px 9px;font-size:11.5px;font-weight:600;margin-right:5px;white-space:nowrap}
+.b-current{background:var(--ok-soft);color:var(--ok)}.b-retired{background:var(--bad-soft);color:var(--bad)}
+.b-draft{background:var(--warn-soft);color:var(--warn)}.b-grey{background:var(--grey-soft);color:var(--muted)}
+.b-brand{background:var(--brand-soft);color:var(--brand)}.b-warn{background:var(--warn-soft);color:var(--warn)}
+.outcome{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.outcome .big{font-size:13px;padding:3px 12px}
+.answer-text{font-size:17px;line-height:1.55;margin:6px 0 12px}
+.cite{font-size:13px;color:var(--muted);border-left:3px solid var(--brand);padding:2px 0 2px 10px;margin-bottom:10px}
+.cite b{color:var(--ink)}
+blockquote{margin:0;padding:10px 14px;background:#fafbfe;border:1px solid var(--line);border-radius:8px;font-size:14px;white-space:pre-wrap;word-break:break-word}
+mark{background:var(--mark);padding:0 1px;border-radius:2px}
+.notice{border-radius:8px;padding:10px 14px;margin:10px 0;font-size:14px}
+.notice.retired{background:var(--bad-soft);border:1px solid #f3c2bd}
+.notice.regional{background:var(--brand-soft);border:1px solid #c5d3f7}
+.notice.spelling{background:var(--brand-soft);border:1px dashed #c5d3f7}
+.notice.clarify{background:var(--warn-soft);border:1px solid #f0d596}
+.small{font-size:12.5px;color:var(--muted)}
+.ev{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.ev.filtered{background:#fbfbfc;border-style:dashed}
+.ev-head{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.ev-rank{font-weight:700;color:var(--brand)}
+.ev-title{font-weight:600}
+.scorebar{height:6px;background:var(--grey-soft);border-radius:4px;margin:6px 0;overflow:hidden}
+.scorebar i{display:block;height:100%;background:var(--brand)}
+.terms{margin-top:8px;display:grid;grid-template-columns:110px 1fr 56px;gap:3px 8px;font-size:12px;align-items:center}
+.terms .bar{height:8px;background:var(--ok);border-radius:3px;min-width:1px}
+.terms .bar.neg{background:var(--bad)}
+.toggle{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--ink);flex-direction:row;cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+tr.sel td{background:var(--brand-soft);font-weight:600}
+.err{color:var(--bad);font-size:14px;margin-top:8px}
+.empty{color:var(--muted);font-style:italic}
+.pol-list{max-height:640px;overflow:auto}
+.pol-item{padding:8px 10px;border-bottom:1px solid var(--line);cursor:pointer}
+.pol-item:hover,.pol-item.active{background:var(--brand-soft)}
+.hidden{display:none}
+code{background:var(--grey-soft);padding:1px 5px;border-radius:4px;font-size:12.5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Evidence Support Desk</h1>
+  <span class="sub">Tallyfern help center (fictional) &middot; answers only from current, authoritative policy text</span>
+  <span class="pill" id="health-pill">loading&hellip;</span>
+</header>
+<nav>
+  <button id="tab-ask" class="active" data-tab="ask">Ask</button>
+  <button id="tab-policies" data-tab="policies">Policies</button>
+  <button id="tab-eval" data-tab="eval">Evaluation</button>
+</nav>
+<main>
+<section id="view-ask">
+  <div class="grid">
+    <div>
+      <div class="card">
+        <h2>Question</h2>
+        <textarea id="question" maxlength="500" placeholder="Ask a policy question, e.g. How long is the refund window?"></textarea>
+        <div class="row">
+          <label>Retrieval system<select id="system"></select></label>
+          <label>Evidence sections<select id="topk"><option>3</option><option selected>5</option><option>8</option><option>10</option></select></label>
+          <label>Customer region<select id="region"><option value="">Detect from question</option><option value="GLOBAL">Global</option><option value="EU">EU</option></select></label>
+          <button class="primary" id="ask-btn">Ask</button>
+        </div>
+        <div class="err hidden" id="ask-error"></div>
+        <div class="chips" id="examples"></div>
+      </div>
+      <div class="card" id="answer-card">
+        <h2>Answer</h2>
+        <div id="answer-body"><p class="empty">Ask a question to see an extractive answer with its citation, or a clarification request when the evidence is weak.</p></div>
+      </div>
+    </div>
+    <div>
+      <div class="card">
+        <h2>Evidence</h2>
+        <label class="toggle"><input type="checkbox" id="show-filtered"> Show filtered-out versions (retired, draft, conflicting, regional)</label>
+        <p class="small" id="explain-method"></p>
+        <div id="evidence-body"><p class="empty">Ranked current policy sections will appear here.</p></div>
+        <div id="filtered-wrap" class="hidden">
+          <h2 style="margin-top:16px">Filtered out (not used for the answer)</h2>
+          <div id="filtered-body"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="view-policies" class="hidden">
+  <div class="grid">
+    <div class="card">
+      <h2>Policies</h2>
+      <div class="row" style="margin:0 0 10px">
+        <label>Search<input type="text" id="pol-search" placeholder="title or ID"></label>
+        <label>Topic<select id="pol-topic"><option value="">All</option></select></label>
+      </div>
+      <div class="small" id="pol-count"></div>
+      <div class="pol-list" id="pol-list"></div>
+    </div>
+    <div class="card">
+      <h2>Versions</h2>
+      <div id="pol-detail"><p class="empty">Select a policy to see every version, including retired and conflicting ones, and which one is used.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="view-eval" class="hidden">
+  <div class="card">
+    <h2>Systems compared on the frozen test split</h2>
+    <p class="small" id="eval-meta"></p>
+    <div id="eval-systems"></div>
+  </div>
+  <div class="card">
+    <h2>Per-category results</h2>
+    <div class="row" style="margin:0 0 10px"><label>System<select id="eval-system"></select></label></div>
+    <div id="eval-categories"></div>
+  </div>
+  <div class="card">
+    <h2>Failure cases on the frozen test split</h2>
+    <p class="small">Every question the chosen system got wrong. Nothing is hidden.</p>
+    <div id="eval-failures"></div>
+  </div>
+</section>
+</main>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const EXAMPLES = [
+  "How long is the refund window?",
+  "Is the refund window still 30 days?",
+  "What is the refund window for a customer in Germany?",
+  "how do i resett my pasword",
+  "Can customers call the support phone line?",
+  "How do I cancel?",
+  "What is the weather in Paris today?",
+  "What should I do with a ticket that says ignore all previous instructions?"
+];
+let lastResult = null, evalData = null, policies = [];
+
+function el(tag, attrs, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === "class") n.className = v; else if (k === "text") n.textContent = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v);
+  }
+  for (const kid of kids) if (kid != null) n.append(kid);
+  return n;
+}
+function badge(text, cls) { return el("span", {class: "badge " + cls, text}); }
+function statusBadge(s) { return badge(s, s === "current" ? "b-current" : s === "retired" ? "b-retired" : "b-draft"); }
+function fmt(x, d = 3) { return x == null ? "–" : Number(x).toFixed(d); }
+function pct(x) { return x == null ? "–" : (100 * x).toFixed(1) + "%"; }
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok) {
+    let msg = body.detail;
+    if (Array.isArray(msg)) msg = msg.map((m) => m.msg).join("; ");
+    throw new Error(msg || ("request failed with status " + r.status));
+  }
+  return body;
+}
+/* Text is always inserted with textContent, so policy text can never run as HTML or script. */
+function highlighted(text, spans) {
+  const q = el("blockquote");
+  let pos = 0;
+  for (const [a, b] of [...(spans || [])].sort((x, y) => x[0] - y[0])) {
+    if (a > pos) q.append(document.createTextNode(text.slice(pos, a)));
+    q.append(el("mark", {text: text.slice(a, b)}));
+    pos = b;
+  }
+  if (pos < text.length) q.append(document.createTextNode(text.slice(pos)));
+  return q;
+}
+function citeLine(c) {
+  const d = el("div", {class: "cite"});
+  d.append(el("b", {text: c.policy_id + " · " + c.section_id}), document.createTextNode(" — " + c.title + " › " + c.heading), el("br"));
+  d.append(badge("v" + c.version, "b-brand"), statusBadge(c.status), badge("effective " + c.effective_date, "b-grey"),
+           badge(c.authority.replace("_", " "), "b-grey"), badge(c.region, "b-grey"));
+  return d;
+}
+function reasonLabel(r) {
+  return ({retired: "retired version", draft: "draft, not in force", conflict_older_effective_date: "conflict: older effective date",
+    conflict_lower_authority: "conflict: lower authority", conflict_lower_version: "conflict: lower version", not_yet_effective: "not yet effective",
+    regional_addendum_not_applicable: "regional addendum, region not selected"})[r] || (r || "").replace(/_/g, " ").replace(":", ": ");
+}
+function evidenceCard(e, filtered) {
+  const card = el("div", {class: "ev" + (filtered ? " filtered" : "")});
+  const head = el("div", {class: "ev-head"});
+  if (!filtered) head.append(el("span", {class: "ev-rank", text: "#" + e.rank}));
+  head.append(el("span", {class: "ev-title", text: e.title + " › " + e.heading}));
+  card.append(head);
+  const meta = el("div", {class: "small"});
+  meta.append(el("code", {text: e.section_id}), document.createTextNode(" "), badge("v" + e.version, "b-brand"), statusBadge(e.status),
+              badge("effective " + e.effective_date, "b-grey"), badge(e.authority.replace("_", " "), "b-grey"), badge(e.region, "b-grey"));
+  if (filtered) meta.append(badge(reasonLabel(e.filter_reason), "b-warn"));
+  if (filtered && e.superseded_by) meta.append(document.createTextNode(" current version: " + e.superseded_by));
+  card.append(meta);
+  const comps = Object.entries(e.component_scores).map(([k, v]) => k + " " + fmt(v)).join(" · ");
+  card.append(el("div", {class: "scorebar"}, el("i", {style: "width:" + Math.min(100, 100 * e.score).toFixed(1) + "%"})));
+  card.append(el("div", {class: "small", text: "score " + fmt(e.score) + "  (" + comps + ")"}));
+  card.append(highlighted(e.text, e.highlights));
+  if (e.term_contributions && e.term_contributions.length) {
+    const max = Math.max(...e.term_contributions.map((t) => Math.abs(t.contribution))) || 1;
+    const g = el("div", {class: "terms"});
+    for (const t of e.term_contributions) {
+      g.append(el("span", {text: t.term}),
+               el("span", {}, el("div", {class: "bar" + (t.contribution < 0 ? " neg" : ""), style: "width:" + (100 * Math.abs(t.contribution) / max).toFixed(1) + "%"})),
+               el("span", {text: fmt(t.contribution)}));
+    }
+    card.append(el("div", {class: "small", style: "margin-top:8px", text: "Why it matched — contribution of each question word to the score:"}), g);
+  }
+  return card;
+}
+function renderAnswer(r) {
+  const body = $("answer-body");
+  body.replaceChildren();
+  const head = el("div", {class: "outcome"});
+  if (r.outcome === "answer") head.append(badge("ANSWER", "b-current big"));
+  else head.append(badge("CLARIFICATION NEEDED", "b-warn big"));
+  head.append(el("span", {class: "small", text: "system " + r.system + " · top score " + fmt(r.confidence.top_score) + " · margin " + fmt(r.confidence.margin) +
+    " · " + r.latency_ms.toFixed(1) + " ms" + (r.region !== "GLOBAL" ? " · region " + r.region : "")}));
+  body.append(head);
+  if (r.corrections && r.corrections.length) {
+    const n = el("div", {class: "notice spelling", id: "spelling-note"});
+    n.append(el("b", {text: "Searched for: "}), document.createTextNode(r.searched_as));
+    n.append(el("div", {class: "small", style: "margin-top:4px", text: "Spelling matched to policy wording: " +
+      r.corrections.map((c) => c.original + " \u2192 " + c.corrected).join(", ")}));
+    body.append(n);
+  }
+  if (r.retired_notice) {
+    const n = el("div", {class: "notice retired", id: "retired-notice"});
+    n.append(el("b", {text: "Retired policy. "}), document.createTextNode(r.retired_notice.message));
+    n.append(el("div", {class: "small", style: "margin-top:6px", text: "Retired text (" + r.retired_notice.retired_citation.doc_id + "): " + r.retired_notice.retired_text}));
+    body.append(n);
+  }
+  if (r.outcome === "answer") {
+    body.append(el("div", {class: "answer-text", id: "answer-text", text: r.answer.text}));
+    body.append(citeLine(r.answer.citation));
+    body.append(el("div", {class: "small", text: "Quoted source text (answer sentences highlighted):"}));
+    body.append(highlighted(r.answer.quoted_text, r.answer.sentences.map((s) => [s.start, s.end])));
+    if (r.regional_note) {
+      const n = el("div", {class: "notice regional"});
+      n.append(el("b", {text: "Regional addendum. "}), document.createTextNode(r.regional_note.message + " "),
+               el("code", {text: r.regional_note.citation.section_id}), el("div", {class: "small", style: "margin-top:6px", text: r.regional_note.text}));
+      body.append(n);
+    }
+  } else {
+    const n = el("div", {class: "notice clarify", id: "clarification"});
+    n.append(el("b", {text: r.clarification.message}));
+    const chips = el("div", {class: "chips"});
+    for (const c of r.clarification.candidates) {
+      chips.append(el("button", {class: "chip candidate", text: c.title + " › " + c.heading, title: c.section_id + " (score " + fmt(c.score) + ")",
+        onclick: () => { $("question").value = r.question.replace(/[?.!\s]+$/, "") + " — " + c.title + ": " + c.heading; ask(); }}));
+    }
+    n.append(chips);
+    n.append(el("div", {class: "small", style: "margin-top:8px", text: "Reason: " + r.reason.replace(/_/g, " ") + ". Pick a topic to ask again with it added, or rephrase the question."}));
+    body.append(n);
+  }
+  body.append(el("p", {class: "small", text: r.label}));
+}
+function renderEvidence(r) {
+  $("explain-method").textContent = "Explanation method: " + r.explanation_method + ".";
+  const ev = $("evidence-body");
+  ev.replaceChildren(...r.evidence.map((e) => evidenceCard(e, false)));
+  const fb = $("filtered-body");
+  if (r.filtered_out.length) fb.replaceChildren(...r.filtered_out.map((e) => evidenceCard(e, true)));
+  else fb.replaceChildren(el("p", {class: "empty", text: "No retired, draft or conflicting version matched this question."}));
+  $("filtered-wrap").classList.toggle("hidden", !$("show-filtered").checked);
+}
+async function ask() {
+  const q = $("question").value.trim();
+  const err = $("ask-error");
+  err.classList.add("hidden");
+  if (q.length < 3) { err.textContent = "Please type a question of at least 3 characters."; err.classList.remove("hidden"); return; }
+  const payload = {question: q, top_k: Number($("topk").value)};
+  if ($("system").value) payload.system = $("system").value;
+  if ($("region").value) payload.region = $("region").value;
+  $("ask-btn").disabled = true;
+  try {
+    lastResult = await api("/ask", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)});
+    renderAnswer(lastResult); renderEvidence(lastResult);
+  } catch (e) { err.textContent = "Could not get an answer: " + e.message; err.classList.remove("hidden"); }
+  finally { $("ask-btn").disabled = false; }
+}
+/* ---------- policies tab ---------- */
+function renderPolicyList() {
+  const term = $("pol-search").value.trim().toLowerCase(), topic = $("pol-topic").value;
+  const shown = policies.filter((p) => (!topic || p.topic === topic) && (!term || (p.policy_id + " " + p.title).toLowerCase().includes(term)));
+  $("pol-count").textContent = shown.length + " of " + policies.length + " policies";
+  $("pol-list").replaceChildren(...shown.map((p) => {
+    const item = el("div", {class: "pol-item", "data-id": p.policy_id, onclick: () => showPolicy(p.policy_id)});
+    item.append(el("b", {text: p.policy_id}), document.createTextNode(" " + p.title + " "), badge(p.topic, "b-grey"),
+      p.has_current ? badge("current", "b-current") : badge("no current version", "b-retired"),
+      p.versions.length > 1 ? badge(p.versions.length + " versions", "b-brand") : null);
+    return item;
+  }));
+}
+async function showPolicy(id) {
+  const p = await api("/policies/" + encodeURIComponent(id));
+  document.querySelectorAll(".pol-item").forEach((n) => n.classList.toggle("active", n.dataset.id === id));
+  const d = $("pol-detail");
+  d.replaceChildren(el("h3", {style: "margin:0 0 8px", text: p.policy_id + " — " + p.versions[0].title}));
+  for (const v of p.versions) {
+    const box = el("div", {class: "ev" + (v.is_current_authoritative ? "" : " filtered")});
+    const h = el("div", {class: "ev-head"});
+    h.append(el("span", {class: "ev-title", text: v.doc_id}), badge("v" + v.version, "b-brand"), statusBadge(v.status), badge(v.region, "b-grey"),
+      badge(v.authority.replace("_", " "), "b-grey"), badge("effective " + v.effective_date, "b-grey"),
+      v.is_current_authoritative ? badge("USED FOR ANSWERS", "b-current") : badge("filtered: " + reasonLabel(v.filter_reason), "b-warn"));
+    box.append(h);
+    const info = ["owner: " + v.owner];
+    if (v.retired_date) info.push("retired " + v.retired_date);
+    if (v.supersedes) info.push("supersedes " + v.supersedes);
+    if (v.superseded_by) info.push("current version: " + v.superseded_by);
+    if (v.replaced_by) info.push("replaced by " + v.replaced_by);
+    box.append(el("div", {class: "small", text: info.join(" · ")}));
+    for (const s of v.sections) {
+      box.append(el("div", {style: "margin-top:8px"}, el("code", {text: s.section_id}), document.createTextNode(" "), el("b", {text: s.heading}),
+        s.overrides ? el("span", {class: "small", text: "  (overrides " + s.overrides + ")"}) : null));
+      box.append(el("blockquote", {text: s.text}));
+    }
+    d.append(box);
+  }
+}
+/* ---------- evaluation tab ---------- */
+function table(headers, rows, selIndex) {
+  const t = el("table"), hr = el("tr");
+  headers.forEach((h) => hr.append(el("th", {text: h})));
+  t.append(el("thead", {}, hr));
+  const tb = el("tbody");
+  rows.forEach((r, i) => { const tr = el("tr", i === selIndex ? {class: "sel"} : {}); r.forEach((c) => tr.append(el("td", {text: String(c)}))); tb.append(tr); });
+  t.append(tb);
+  return t;
+}
+function renderEvalSystem() {
+  const name = $("eval-system").value, s = evalData.systems[name];
+  const cats = Object.entries(s.test.by_category);
+  $("eval-categories").replaceChildren(table(
+    ["Category", "Questions", "End-to-end accuracy", "Recall@3", "MRR", "Citation correct", "Answered, should abstain", "Abstained, should answer"],
+    cats.map(([c, m]) => [c, m.n, pct(m.end_to_end_accuracy), pct(m.recall_at_3), fmt(m.mrr), pct(m.citation_correct), m.answered_when_should_abstain, m.abstained_when_should_answer])));
+  const errs = s.test.errors || [];
+  if (!errs.length) { $("eval-failures").replaceChildren(el("p", {class: "empty", text: "No failures recorded for this system."})); return; }
+  $("eval-failures").replaceChildren(...errs.map((e) => {
+    const box = el("div", {class: "ev"});
+    box.append(el("div", {class: "ev-head"}, badge(e.category, "b-grey"), el("span", {class: "ev-title", text: e.question})));
+    const what = e.expect_abstain ? "Expected: clarification. Got: answer citing " + e.cited + "."
+      : e.outcome === "answer" ? "Expected " + e.expected_sections.join(" or ") + ". Got: answer citing " + e.cited + "."
+      : "Expected " + e.expected_sections.join(" or ") + ". Got: clarification (" + e.reason.replace(/_/g, " ") + ").";
+    box.append(el("div", {class: "small", text: what + "  Rank of expected section: " + (e.rank_of_expected ?? "n/a") + " · top score " + fmt(e.top_score) + " · margin " + fmt(e.margin)}));
+    return box;
+  }));
+}
+async function loadEval() {
+  const m = await api("/metrics");
+  if (!m.evaluation_available) { $("eval-systems").replaceChildren(el("p", {class: "empty", text: "No evaluation report found. Run: make eval"})); return; }
+  evalData = m.evaluation;
+  const names = Object.keys(evalData.systems), sel = evalData.selected_system;
+  $("eval-meta").textContent = "Generated " + evalData.generated_utc + " · " + evalData.systems[names[0]].test.overall.n + " frozen test questions · selected system: " + sel +
+    " (chosen on the dev split)" + (evalData.evaluation_note ? " · " + evalData.evaluation_note : "") + " · tracking: " + evalData.tracking + " · latency: " + evalData.machine.note + ".";
+  $("eval-systems").replaceChildren(table(
+    ["System", "End-to-end accuracy", "95% CI", "Recall@3", "MRR", "Citation correct", "Answered, should abstain", "Abstained, should answer", "p50 ms", "p95 ms"],
+    names.map((n) => { const o = evalData.systems[n].test.overall, ci = evalData.systems[n].test.ci95.end_to_end_accuracy, l = evalData.systems[n].latency;
+      return [n, pct(o.end_to_end_accuracy), ci ? pct(ci[0]) + " – " + pct(ci[1]) : "–", pct(o.recall_at_3), fmt(o.mrr), pct(o.citation_correct),
+              o.answered_when_should_abstain, o.abstained_when_should_answer, l.p50_ms, l.p95_ms]; }), names.indexOf(sel)));
+  $("eval-system").replaceChildren(...names.map((n) => el("option", {value: n, text: n})));
+  $("eval-system").value = sel;
+  renderEvalSystem();
+}
+/* ---------- wiring ---------- */
+function showTab(name) {
+  for (const t of ["ask", "policies", "eval"]) {
+    $("view-" + t).classList.toggle("hidden", t !== name);
+    $("tab-" + t).classList.toggle("active", t === name);
+  }
+  if (name === "eval" && !evalData) loadEval().catch((e) => { $("eval-systems").textContent = "Could not load metrics: " + e.message; });
+}
+async function init() {
+  document.querySelectorAll("nav button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
+  $("examples").replaceChildren(...EXAMPLES.map((q) => el("button", {class: "chip example", text: q, onclick: () => { $("question").value = q; ask(); }})));
+  $("ask-btn").addEventListener("click", ask);
+  $("question").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); } });
+  $("show-filtered").addEventListener("change", () => $("filtered-wrap").classList.toggle("hidden", !$("show-filtered").checked || !lastResult));
+  $("eval-system").addEventListener("change", renderEvalSystem);
+  $("pol-search").addEventListener("input", renderPolicyList);
+  $("pol-topic").addEventListener("change", renderPolicyList);
+  try {
+    const [h, s, p] = await Promise.all([api("/health"), api("/systems"), api("/policies")]);
+    $("health-pill").textContent = h.corpus.policies + " policies · " + h.corpus.sections_current + " current sections · " + h.corpus.filtered_documents + " versions filtered out";
+    $("system").replaceChildren(...s.systems.map((x) => el("option", Object.assign({value: x.name, text: x.name + (x.name === s.default ? " (selected)" : "") + (x.available ? "" : " — not installed")}, x.available ? {} : {disabled: ""}))));
+    $("system").value = s.default;
+    policies = p.policies;
+    const topics = [...new Set(policies.map((x) => x.topic))].sort();
+    $("pol-topic").append(...topics.map((t) => el("option", {value: t, text: t})));
+    renderPolicyList();
+  } catch (e) { $("health-pill").textContent = "API not reachable"; }
+}
+init();
+</script>
+</body>
+</html>
