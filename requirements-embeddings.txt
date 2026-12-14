@@ -1,0 +1,6 @@
+# Optional: sentence-embedding systems (embed, hybrid_embed).
+# Install the CPU build of torch first:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+# then:  pip install -r requirements-embeddings.txt  &&  python scripts/download_model.py
+sentence-transformers==6.3.0
+transformers==5.27.1

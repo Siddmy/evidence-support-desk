@@ -1,0 +1,15 @@
+# Core runtime, evaluation, tests and screenshots. Versions are the ones this project was built and tested with.
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+PyYAML==6.0.4
+pydantic==2.14.4
+fastapi==0.168.0
+uvicorn==0.56.0
+httpx==0.29.0
+pytest==9.2.0
+hypothesis==6.173.3
+ruff==0.17.7
+matplotlib==3.11.2
+mlflow-skinny==3.18.1
+playwright==1.66.0

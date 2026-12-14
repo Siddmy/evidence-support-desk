@@ -1,0 +1,9 @@
+.git
+mlruns
+models
+artifacts
+data/public/raw
+**/__pycache__
+.pytest_cache
+docs
+tests

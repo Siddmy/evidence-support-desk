@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 Siddhardha Myneni
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Scope and third-party data
+
+The MIT License above covers the source code, the fictional "Tallyfern" policy
+corpus (corpus/) and the labelled questions (data/eval/), all written for this
+project.
+
+The public benchmark uses the "Bitext Customer Support LLM Chatbot Training
+Dataset" by Bitext Innovations, published on Hugging Face under the Community
+Data License Agreement - Sharing - Version 1.0 (CDLA-Sharing-1.0,
+https://cdla.dev/sharing-1-0/). That dataset is NOT part of this repository and
+is not relicensed here: it is downloaded by scripts/download_public_data.py
+into a git-ignored folder. See data/PROVENANCE.md for the source, revision and
+checksum.
+
+The optional embedding model sentence-transformers/all-MiniLM-L6-v2 (Apache-2.0
+according to its model card) is likewise downloaded separately and not
+redistributed here.
+
+src/supportdesk/resources/english_words.txt is a list of lower-case English
+words extracted by scripts/build_lexicon.py from the vocabulary file of that
+model (the uncased BERT WordPiece vocabulary, Apache-2.0). It is a plain word
+list, redistributed here under the Apache License, Version 2.0
+(https://www.apache.org/licenses/LICENSE-2.0); see data/PROVENANCE.md.

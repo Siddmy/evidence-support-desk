@@ -1,0 +1,26 @@
+# Lint configuration (ruff check .). Line length follows the existing code style.
+line-length = 160
+target-version = "py312"
+src = ["src", "tests"]
+extend-exclude = ["mlruns", "models", "artifacts", "data"]
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP", "C4", "SIM", "RUF"]
+ignore = [
+    "RUF001",  # the docs and UI text use typographic dashes on purpose
+    "RUF002",
+    "RUF003",
+    "SIM108",
+    "UP045",   # Optional[...] is kept for readability in pydantic models
+    "UP007",
+    "SIM905",  # the stopword list is easier to read as one split string
+    "B905",    # zip() over sequences built to the same length a line earlier
+    "RUF005",
+    "RUF007",
+    "C408",
+    "C416",
+]
+
+[lint.per-file-ignores]
+"tests/*" = ["B011", "E501"]
+"scripts/*" = ["E501"]  # report-rendering f-strings

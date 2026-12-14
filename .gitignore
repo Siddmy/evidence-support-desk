@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Generated at run time: experiment tracking, model cache, index artifacts, raw public data
+mlruns/
+models/
+artifacts/
+*.joblib
+*.pkl
+*.npy
+*.npz
+*.faiss
+data/public/raw/
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
