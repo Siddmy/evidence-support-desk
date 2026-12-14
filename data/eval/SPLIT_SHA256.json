@@ -1,0 +1,22 @@
+{
+  "seed": 20261213,
+  "files": {
+    "dev.jsonl": {
+      "sha256": "aa6d115513a922e709c4933987384cacb435449504db28d9d846b3eafadb327e",
+      "questions": 75
+    },
+    "test_frozen.jsonl": {
+      "sha256": "f9d1518a6c2c5e8f9603b476ae8b2080d08b85085c71185dad41bb01eedfce1a",
+      "questions": 72
+    }
+  },
+  "questions_sha256": "b0953d29566ef976806666722b08846a43c6db477f1a276c8851d9425b2bda90",
+  "pinned_to_dev": [
+    "Can customers call the support phone line?",
+    "How do I cancel?",
+    "Is the refund window still 30 days?",
+    "What is the refund window for a customer in Germany?",
+    "What is the weather in Paris today?",
+    "how do i resett my pasword"
+  ]
+}

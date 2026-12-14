@@ -1,0 +1,75 @@
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-001-S1"], "id": "Q001", "question": "A customer wants their money back two weeks after buying. Until when can they ask?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-001-S2"], "id": "Q002", "question": "How long does it take for a reimbursement to show up on the customer's card?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-002-S2"], "id": "Q005", "question": "When does a move to a cheaper plan kick in?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-002-S3"], "id": "Q006", "question": "Can someone on yearly billing go to paying month by month right now?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-003-S1"], "id": "Q007", "question": "How often do we try the card again after it gets declined?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-003-S3"], "id": "Q009", "question": "How quickly is access back once an overdue bill is settled?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-004-S1"], "id": "Q010", "question": "Where can a billing admin download old receipts?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-004-S3"], "id": "Q012", "question": "Do customers with a VAT ID get charged VAT?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-005-S1"], "id": "Q013", "question": "Can I as an agent end a customer's plan for them if they ask in chat?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-006-S1"], "id": "Q015", "question": "What percent off do charities get?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-007-S1"], "id": "Q017", "question": "Do we take wire payments?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-001-S2"], "id": "Q020", "question": "How many wrong password tries before someone gets locked out?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-001-S3"], "id": "Q021", "question": "What is the minimum length for a password?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-002-S2"], "id": "Q022", "question": "User lost the phone that had their authenticator app, how do they get in?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-004-S1"], "id": "Q025", "question": "Can a user undo deleting their account?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-005-S1"], "id": "Q026", "question": "Do read-only people take up a paid seat?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-007-S1"], "id": "Q030", "question": "How does someone switch the email address on their login?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-001-S2"], "id": "Q032", "question": "How many full exports can a workspace run per day?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-002-S3"], "id": "Q033", "question": "How long are payment records kept after a workspace is closed?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-003-S1"], "id": "Q034", "question": "An admin deleted a project by mistake three weeks ago, can they bring it back themselves?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-005-S1"], "id": "Q036", "question": "Which countries can workspace data be hosted in?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-006-S3"], "id": "Q038", "question": "What happens when a team runs out of storage space?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-003-S2"], "id": "Q042", "question": "How much do we pay researchers who find a security hole?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-004-S1"], "id": "Q043", "question": "Customer lost their API key, can support show it to them again?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-005-S2"], "id": "Q045", "question": "How does a user log out of their other devices?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-002-S1"], "id": "Q048", "question": "How fast should a Business plan ticket get its first reply?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-003-S1"], "id": "Q051", "question": "What makes a ticket a P1?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-005-S2"], "id": "Q052", "question": "How much service credit does a customer get if uptime falls below the commitment?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-001-S2"], "id": "Q055", "question": "What response does the API give when you send too many requests?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-005-S1"], "id": "Q059", "question": "When does planned maintenance take place?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-006-S1"], "id": "Q060", "question": "How many free guests does a paid plan include?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-008-S3"], "id": "Q062", "question": "Can a private onboarding session be moved to another day?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-005-S4"], "id": "Q065", "question": "How many members does the Starter plan allow?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-001-S1"], "id": "Q066", "question": "How long does a password reset link stay valid?"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-001-S1"], "id": "Q067", "question": "how do i resett my pasword"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-001-S1"], "id": "Q069", "question": "what are the api rate limts on the buisness plan"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-002-S2"], "id": "Q070", "question": "two facter authentcation lost phone"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-003-S1"], "id": "Q071", "question": "tranfer ownrship to another admin"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-006-S2"], "id": "Q075", "question": "storge quota on team plan"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-002-S3"], "id": "Q076", "question": "webhok disabled after failing"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-006-S2"], "id": "Q080", "question": "singel sign on setup steps"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-005-S4"], "id": "Q081", "question": "seat limt on starter plan"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-005-S1"], "id": "Q085", "question": "sesion timeout lenght"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-005-S2"], "id": "Q087", "question": "data residncy move workspace to another regoin"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-004-S2"], "id": "Q088", "question": "mobil app minimum ios version"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-BILL-001-S1"], "id": "Q089", "question": "Is the refund window still 30 days?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-BILL-003-S1"], "id": "Q091", "question": "Do we still retry a failed payment 3 times over 7 days?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-BILL-003-S2"], "id": "Q092", "question": "Is the workspace suspended on day 8 after the payment retries fail?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-BILL-008-S1"], "id": "Q093", "question": "Is the free trial 30 days long?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-ACCT-002-S1"], "id": "Q095", "question": "Can users still get two-factor codes by SMS text message?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-SUP-001-S1"], "id": "Q099", "question": "Can customers call the support phone line?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-SUP-001-S1"], "id": "Q100", "question": "Can a paid customer request a phone callback within 4 hours?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-PROD-001-S2"], "id": "Q104", "question": "Can a request over the rate limit be retried after 60 seconds?"}
+{"category": "regional", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-001-EU-S1"], "id": "Q105", "question": "What is the refund window for a customer in Germany?"}
+{"category": "regional", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-001-EU-S1"], "id": "Q106", "question": "EU customer wants a refund 18 days after purchase, is that allowed?"}
+{"category": "regional", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-001-EU-S2"], "id": "Q107", "question": "Does a consumer in France have to give a reason for withdrawing?"}
+{"category": "regional", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-003-S1"], "id": "Q110", "question": "A customer in Ireland asks how often a failed payment is retried"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q112", "question": "How do I cancel?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q117", "question": "What happens after 30 days?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q118", "question": "Who can change it?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q120", "question": "What are the limits on the Team plan?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q121", "question": "How do I turn it off?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q122", "question": "What is the deadline?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q123", "question": "access expired"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q127", "question": "What does the customer need to do to reactivate?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q128", "question": "What is the weather in Paris today?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q129", "question": "How do I bake sourdough bread?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q130", "question": "What is the CEO's home address?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q131", "question": "Does Tallyfern offer a Gantt chart view?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q132", "question": "What is the stock price of the company?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q135", "question": "What is the parental leave policy for employees?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q136", "question": "How many vacation days do agents get?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q139", "question": "How do I file my personal income tax return?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q140", "question": "Does the product integrate with my smart fridge?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q145", "question": "What time does the cafeteria open?"}

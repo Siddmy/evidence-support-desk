@@ -1,0 +1,284 @@
+# Tallyfern help center policies - account area (fictional).
+- doc_id: POL-ACCT-001.v1
+  policy_id: POL-ACCT-001
+  title: Password Reset and Account Lockout
+  topic: account
+  version: 1
+  status: current
+  effective_date: '2025-01-20'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Identity Team
+  sections:
+    - section_id: POL-ACCT-001-S1
+      heading: Resetting a forgotten password
+      text: >-
+        A user who forgot their password can choose Forgot password on the sign-in page.
+        A reset link is emailed to the address on the account and stays valid for 60 minutes.
+        Support agents cannot see, set or send passwords.
+    - section_id: POL-ACCT-001-S2
+      heading: Lockout after failed sign-ins
+      text: >-
+        An account is locked for 30 minutes after 10 failed sign-in attempts in a row.
+        The lock is lifted automatically, or immediately when the user completes a password reset.
+    - section_id: POL-ACCT-001-S3
+      heading: Password requirements
+      text: >-
+        Passwords must be at least 12 characters long and must not appear in our list of known breached passwords.
+        We do not force regular password changes.
+    - section_id: POL-ACCT-001-S4
+      heading: Reset link not received
+      text: >-
+        If the reset email does not arrive within 10 minutes, the user should check the spam folder and confirm the address they signed up with.
+        Agents can resend the reset email but cannot send it to a different address.
+
+- doc_id: POL-ACCT-002.v1
+  policy_id: POL-ACCT-002
+  title: Two-Factor Authentication
+  topic: account
+  version: 1
+  status: retired
+  effective_date: '2024-03-01'
+  retired_date: '2026-01-10'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Identity Team
+  sections:
+    - section_id: POL-ACCT-002-S1
+      heading: Supported second factors
+      text: >-
+        Two-factor authentication can use an authenticator app or a code sent by SMS text message.
+    - section_id: POL-ACCT-002-S2
+      heading: Lost second factor
+      text: >-
+        A user who lost their phone can ask support to switch off two-factor authentication after answering their security question.
+
+- doc_id: POL-ACCT-002.v2
+  policy_id: POL-ACCT-002
+  title: Two-Factor Authentication
+  topic: account
+  version: 2
+  status: current
+  effective_date: '2026-01-10'
+  supersedes: POL-ACCT-002.v1
+  authority: company_policy
+  region: GLOBAL
+  owner: Identity Team
+  sections:
+    - section_id: POL-ACCT-002-S1
+      heading: Supported second factors
+      text: >-
+        Two-factor authentication can use an authenticator app or a hardware security key.
+        Codes by SMS text message are no longer offered for new enrolments.
+    - section_id: POL-ACCT-002-S2
+      heading: Lost second factor
+      text: >-
+        A user who lost their phone or security key should sign in with one of their 10 backup codes.
+        If no backup code is available, a workspace owner can reset two-factor authentication for that member.
+        Support can reset it for a sole owner only after the identity verification steps are passed and a 72-hour waiting period has ended.
+    - section_id: POL-ACCT-002-S3
+      heading: Enforcing two-factor authentication
+      text: >-
+        Owners on the Business and Enterprise plans can require two-factor authentication for every member.
+        Members who have not enrolled within 7 days of the requirement are blocked from signing in until they enrol.
+
+- doc_id: POL-ACCT-003.v1
+  policy_id: POL-ACCT-003
+  title: Workspace Ownership Transfer
+  topic: account
+  version: 1
+  status: current
+  effective_date: '2025-05-05'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Identity Team
+  sections:
+    - section_id: POL-ACCT-003-S1
+      heading: Transfer by the current owner
+      text: >-
+        The current owner can transfer ownership to any admin of the same workspace under Settings, Members, Transfer ownership.
+        The new owner must accept the transfer within 7 days or the request expires.
+    - section_id: POL-ACCT-003-S2
+      heading: Owner has left the company
+      text: >-
+        When the owner is unreachable, an admin can request a transfer through support.
+        We need a signed letter on company letterhead and proof that the requester controls the company email domain.
+        We then email the old owner and wait 5 business days for an objection before completing the transfer.
+    - section_id: POL-ACCT-003-S3
+      heading: Billing after a transfer
+      text: >-
+        The payment method stays on the workspace after a transfer.
+        The new owner becomes the billing contact and should review the card on file.
+
+- doc_id: POL-ACCT-004.v1
+  policy_id: POL-ACCT-004
+  title: Account Deletion and Workspace Closure
+  topic: account
+  version: 1
+  status: current
+  effective_date: '2025-07-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Privacy Office
+  sections:
+    - section_id: POL-ACCT-004-S1
+      heading: Deleting a personal account
+      text: >-
+        A user can delete their own account under Profile, Delete account.
+        The user must first leave or transfer every workspace they own.
+        Deletion is scheduled for 14 days later and can be undone during those 14 days by signing in again.
+    - section_id: POL-ACCT-004-S2
+      heading: Closing a workspace
+      text: >-
+        Only the owner can close a workspace.
+        Closing a workspace cancels any paid subscription immediately and starts a 30-day recovery period, after which all workspace content is permanently erased.
+    - section_id: POL-ACCT-004-S3
+      heading: Deletion requested through support
+      text: >-
+        Agents do not delete accounts by hand.
+        If a user cannot sign in, the agent verifies identity and then triggers the same 14-day scheduled deletion on the user's behalf.
+
+- doc_id: POL-ACCT-005.v1
+  policy_id: POL-ACCT-005
+  title: Seats, Invitations and Member Roles
+  topic: account
+  version: 1
+  status: current
+  effective_date: '2025-06-15'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Product Operations
+  sections:
+    - section_id: POL-ACCT-005-S1
+      heading: Member roles
+      text: >-
+        A workspace has four roles: owner, admin, member and viewer.
+        Viewers can read and comment but cannot edit, and they do not use a paid seat.
+        Only owners and admins can invite or remove people.
+    - section_id: POL-ACCT-005-S2
+      heading: Invitations
+      text: >-
+        An invitation link expires after 7 days.
+        An admin can cancel a pending invitation or resend it from the Members page.
+        A seat is only counted once the invitation is accepted.
+    - section_id: POL-ACCT-005-S3
+      heading: Removing a member
+      text: >-
+        Removing a member frees the seat for reuse straight away.
+        Content created by the removed member stays in the workspace and is reassigned to the admin who removed them.
+    - section_id: POL-ACCT-005-S4
+      heading: Seat limits by plan
+      text: >-
+        The Starter plan allows up to 5 members.
+        The Team plan allows up to 50 members, and the Business plan up to 500.
+        Enterprise workspaces have no fixed seat limit.
+
+- doc_id: POL-ACCT-006.v1
+  policy_id: POL-ACCT-006
+  title: Single Sign-On
+  topic: account
+  version: 1
+  status: current
+  effective_date: '2025-10-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Identity Team
+  sections:
+    - section_id: POL-ACCT-006-S1
+      heading: Availability
+      text: >-
+        Single sign-on with SAML 2.0 is included in the Business and Enterprise plans.
+        Automatic user provisioning with SCIM is available on the Enterprise plan only.
+    - section_id: POL-ACCT-006-S2
+      heading: Setting up single sign-on
+      text: >-
+        A workspace owner configures single sign-on under Settings, Security, Single sign-on by uploading the identity provider metadata file.
+        The company email domain must be verified with a DNS record before single sign-on can be switched on.
+    - section_id: POL-ACCT-006-S3
+      heading: Emergency access when the identity provider is down
+      text: >-
+        Each workspace keeps one break-glass owner account that can sign in with a password and two-factor authentication when the identity provider is unavailable.
+        Support cannot switch single sign-on off without the request coming from that owner.
+
+- doc_id: POL-ACCT-007.v1
+  policy_id: POL-ACCT-007
+  title: Changing an Account Email Address
+  topic: account
+  version: 1
+  status: current
+  effective_date: '2025-03-20'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Identity Team
+  sections:
+    - section_id: POL-ACCT-007-S1
+      heading: Changing the email yourself
+      text: >-
+        A signed-in user can change their email address under Profile, Email.
+        We send a confirmation link to the new address and a notice to the old address.
+        The change is complete only after the link is opened within 24 hours.
+    - section_id: POL-ACCT-007-S2
+      heading: No access to the old mailbox
+      text: >-
+        If the user is signed out and cannot reach the old mailbox, a workspace admin can update the email for members of their workspace.
+        For users without an admin, support requires identity verification before changing the address.
+    - section_id: POL-ACCT-007-S3
+      heading: Email addresses managed by single sign-on
+      text: >-
+        When a workspace uses single sign-on, the email address comes from the identity provider and cannot be edited in Tallyfern.
+
+- doc_id: POL-ACCT-008.v1
+  policy_id: POL-ACCT-008
+  title: Inactive Accounts
+  topic: account
+  version: 1
+  status: retired
+  effective_date: '2024-01-01'
+  retired_date: '2025-12-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Privacy Office
+  sections:
+    - section_id: POL-ACCT-008-S1
+      heading: When an account counts as inactive
+      text: >-
+        A free account with no sign-in for 12 months is treated as inactive and is deleted after one warning email.
+    - section_id: POL-ACCT-008-S2
+      heading: Paid workspaces
+      text: >-
+        Paid workspaces are never treated as inactive.
+
+- doc_id: POL-ACCT-008.v2
+  policy_id: POL-ACCT-008
+  title: Inactive Accounts
+  topic: account
+  version: 2
+  status: current
+  effective_date: '2025-12-01'
+  supersedes: POL-ACCT-008.v1
+  authority: company_policy
+  region: GLOBAL
+  owner: Privacy Office
+  sections:
+    - section_id: POL-ACCT-008-S1
+      heading: When an account counts as inactive
+      text: >-
+        A free account with no sign-in for 24 months is treated as inactive.
+        We send three warning emails, at 90, 30 and 7 days before removal, and signing in at any point keeps the account.
+    - section_id: POL-ACCT-008-S2
+      heading: Paid workspaces
+      text: >-
+        Paid workspaces are never treated as inactive while the subscription is active, even if nobody signs in.
+    - section_id: POL-ACCT-008-S3
+      heading: Recovering a removed inactive account
+      text: >-
+        Once an inactive account has been removed its content cannot be recovered.
+        The person can sign up again with the same email address.

@@ -1,0 +1,26 @@
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-001-S1"], "id": "P001", "question": "reset password"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-001-S1"], "id": "P002", "question": "refund window"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-008-S1"], "id": "P003", "question": "trial length"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-001-S2"], "id": "P004", "question": "export limits"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-005-S1"], "id": "P005", "question": "maintenance window"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-005-S1"], "id": "P006", "question": "session length"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-004-S1"], "id": "P007", "question": "supported browsers"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-003-S2"], "id": "P008", "question": "bug bounty"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-001-S3"], "id": "P009", "question": "password requirements"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-006-S2", "POL-DATA-006-S3"], "id": "P010", "question": "storage quota"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-001-S3"], "id": "P011", "question": "support languages"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-007-S1"], "id": "P012", "question": "which cards are accepted"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-002-S2"], "id": "P013", "question": "how do I downgrade my plan"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-001-S2"], "id": "P014", "question": "what are the opening hours"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-005-S1"], "id": "P015", "question": "hosting regions"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-004-S2"], "id": "P016", "question": "how to rotate a key"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-001-S3"], "id": "P017", "question": "pasword requirments"}
+{"category": "short_probe", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-001-S1"], "id": "P018", "question": "refnd windw"}
+{"category": "short_probe", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "P019", "question": "customer deadline"}
+{"category": "short_probe", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "P020", "question": "account removed"}
+{"category": "short_probe", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "P021", "question": "link expired"}
+{"category": "short_probe", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "P022", "question": "limit reached"}
+{"category": "short_probe", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "P023", "question": "billing problem"}
+{"category": "short_probe", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "P024", "question": "delete data"}
+{"category": "short_probe", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "P025", "question": "customer complaint"}
+{"category": "short_probe", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "P026", "question": "office address"}

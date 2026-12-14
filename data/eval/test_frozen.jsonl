@@ -1,0 +1,72 @@
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-001-S4"], "id": "Q003", "question": "Can we give money back for an extra storage pack they bought?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-002-S1"], "id": "Q004", "question": "Customer moved to a bigger plan halfway through the month, what will they be charged?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-003-S2"], "id": "Q008", "question": "What happens to the workspace if the customer never pays the overdue balance?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-004-S2"], "id": "Q011", "question": "The company name on last month's invoice is wrong, can it be fixed?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-005-S2"], "id": "Q014", "question": "Does the customer lose their projects when they stop paying for the plan?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-006-S4"], "id": "Q016", "question": "Can the education discount be combined with a promotional coupon?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-007-S2"], "id": "Q018", "question": "Is it possible to pay in Canadian dollars?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-008-S3"], "id": "Q019", "question": "What plan does a workspace end up on when the trial period is over?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-002-S3"], "id": "Q023", "question": "Can an owner force everybody to turn on 2FA?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-003-S2"], "id": "Q024", "question": "The person who owned the workspace quit the company. How does an admin take it over?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-005-S2"], "id": "Q027", "question": "How long is an invite link good for?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-006-S1"], "id": "Q028", "question": "Which plans come with SAML login?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-006-S3"], "id": "Q029", "question": "Our identity provider is down and nobody can log in, what now?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-001-S1"], "id": "Q031", "question": "What file format do workspace exports come in?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-003-S3"], "id": "Q035", "question": "Can a deleted comment be recovered?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-006-S1"], "id": "Q037", "question": "What is the biggest file someone can upload on a paid plan?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-001-S1"], "id": "Q039", "question": "How fast do we have to tell customers after a data breach is confirmed?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-001-S3"], "id": "Q040", "question": "A customer thinks someone else got into their account. What should the agent do?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-002-S1"], "id": "Q041", "question": "How can a customer tell whether an email really came from us?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-004-S3"], "id": "Q044", "question": "A customer pasted their API token into the ticket. What do I do?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-001-S2"], "id": "Q046", "question": "What hours is live chat open?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-001-S3"], "id": "Q047", "question": "What languages is support provided in?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-002-S2"], "id": "Q049", "question": "Does the auto-reply count as the first response?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-003-S3"], "id": "Q050", "question": "Customer demands to talk to a supervisor"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-006-S2", "POL-SUP-006-S1"], "id": "Q053", "question": "What does a customer need to confirm before I discuss their invoices?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-007-S1", "POL-SUP-007-S2"], "id": "Q054", "question": "A customer is swearing at me and insulting me in chat, what am I allowed to do?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-002-S2"], "id": "Q056", "question": "How many times is a webhook retried?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-003-S1"], "id": "Q057", "question": "Can I tell a customer when a requested feature will ship?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-004-S3"], "id": "Q058", "question": "Is there a desktop app for Linux?"}
+{"category": "paraphrase", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-007-S2"], "id": "Q061", "question": "Can marketing emails be turned off without losing security alerts?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-004-S1"], "id": "Q063", "question": "How long do we have to answer a personal data access request?"}
+{"category": "direct", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-006-S2"], "id": "Q064", "question": "What is the storage quota on the Team plan?"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-001-S1"], "id": "Q068", "question": "refnud windw for anual plan"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-001-S1", "POL-DATA-001-S3"], "id": "Q072", "question": "exprt workspce data as csv"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-004-S1"], "id": "Q073", "question": "invoce histroy download pdf"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-006-S2"], "id": "Q074", "question": "nonproft discont how to aply"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-PROD-004-S1"], "id": "Q077", "question": "suported browsers for the web app"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-008-S2"], "id": "Q078", "question": "trial extention how many days"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-ACCT-004-S1"], "id": "Q079", "question": "delet my acount"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-003-S1"], "id": "Q082", "question": "restor deleted task from trash"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SEC-003-S1"], "id": "Q083", "question": "vulnerabilty report acknowlegement time"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-SUP-001-S4"], "id": "Q084", "question": "public holliday support closed"}
+{"category": "typo", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-BILL-002-S1"], "id": "Q086", "question": "upgarde plan proration charge"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-BILL-001-S1"], "id": "Q090", "question": "A customer says they have 30 days to get a refund on their annual plan, is that right?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-BILL-008-S2"], "id": "Q094", "question": "Can I extend a trial by 30 extra days?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-ACCT-002-S2"], "id": "Q096", "question": "Can support switch off two-factor after the user answers their security question?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-ACCT-008-S1"], "id": "Q097", "question": "Are free accounts deleted after 12 months without signing in?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-DATA-002-S1"], "id": "Q098", "question": "Do we keep closed workspace content for 90 days?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-SUP-005-S1"], "id": "Q101", "question": "Is our uptime commitment 99.5 percent?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-SUP-005-S2"], "id": "Q102", "question": "Is the service credit 5 percent of the monthly fee?"}
+{"category": "stale", "expect_abstain": false, "expect_retired_notice": true, "expected_sections": ["POL-PROD-001-S1"], "id": "Q103", "question": "Is the API limit 60 requests per minute?"}
+{"category": "regional", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-004-EU-S1"], "id": "Q108", "question": "How long do we have to answer a data access request from someone in the European Union?"}
+{"category": "regional", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-004-EU-S1"], "id": "Q109", "question": "Erasure request from a customer in Spain, what is the deadline?"}
+{"category": "regional", "expect_abstain": false, "expect_retired_notice": false, "expected_sections": ["POL-DATA-005-S2"], "id": "Q111", "question": "Can an Enterprise customer in the Netherlands move their workspace to another hosting region?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q113", "question": "What is the limit?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q114", "question": "How long does it take?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q115", "question": "Can I reset it?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q116", "question": "Tell me about the plan"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q119", "question": "How do I transfer?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q124", "question": "Does the Business plan include it?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q125", "question": "How many days?"}
+{"category": "ambiguous", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q126", "question": "email"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q133", "question": "How do I configure Kubernetes autoscaling?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q134", "question": "Can you recommend a good laptop for video editing?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q137", "question": "Who won the football match last night?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q138", "question": "What is the dress code in the office?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q141", "question": "What's the capital of Australia?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q142", "question": "Is there a student ambassador programme with paid stipends?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q143", "question": "What is the salary range for a support agent?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q144", "question": "How do I train a neural network?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q146", "question": "Can I bring my dog to the office?"}
+{"category": "no_answer", "expect_abstain": true, "expect_retired_notice": false, "expected_sections": [], "id": "Q147", "question": "What is the company's carbon offset policy?"}

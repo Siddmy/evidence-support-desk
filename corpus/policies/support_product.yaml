@@ -1,0 +1,497 @@
+# Tallyfern help center policies - support and product areas (fictional).
+- doc_id: POL-SUP-001.v1
+  policy_id: POL-SUP-001
+  title: Support Hours and Channels
+  topic: support
+  version: 1
+  status: current
+  effective_date: '2026-01-05'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Support Operations
+  sections:
+    - section_id: POL-SUP-001-S1
+      heading: Support channels
+      text: >-
+        Customers can reach support by email and by in-app chat.
+        We do not offer inbound phone support; Enterprise customers can book a scheduled video call through their account manager.
+    - section_id: POL-SUP-001-S2
+      heading: Opening hours
+      text: >-
+        Chat is staffed Monday to Friday from 08:00 to 20:00 Eastern Time.
+        Email tickets are accepted at all times and are worked during the same hours.
+        Enterprise customers have weekend cover for priority 1 issues.
+    - section_id: POL-SUP-001-S3
+      heading: Languages
+      text: >-
+        Support is provided in English, Spanish and German.
+        Tickets written in another language are answered in English with the help of machine translation.
+    - section_id: POL-SUP-001-S4
+      heading: Public holidays
+      text: >-
+        Support is closed on 1 January and 25 December.
+        On other public holidays chat is closed and email tickets are answered on the next business day.
+
+- doc_id: POL-SUP-002.v3
+  policy_id: POL-SUP-002
+  title: Response Time Targets
+  topic: support
+  version: 3
+  status: current
+  effective_date: '2026-04-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Support Operations
+  sections:
+    - section_id: POL-SUP-002-S1
+      heading: First response targets by plan
+      text: >-
+        The first response target is 2 business days for the Starter plan, 1 business day for the Team plan,
+        4 business hours for the Business plan and 1 hour for the Enterprise plan.
+    - section_id: POL-SUP-002-S2
+      heading: What counts as a first response
+      text: >-
+        An automatic acknowledgement email does not count as a first response.
+        The clock starts when the ticket is created and pauses outside opening hours.
+    - section_id: POL-SUP-002-S3
+      heading: Missed targets
+      text: >-
+        Response targets are goals, not guarantees, and missing one does not entitle the customer to a credit.
+        Only the uptime commitment in the service level agreement carries service credits.
+
+- doc_id: POL-SUP-002.guideline-v2
+  policy_id: POL-SUP-002
+  title: Response Time Targets - Chat Team Guideline
+  topic: support
+  version: 2
+  status: current
+  effective_date: '2026-04-01'
+  supersedes: null
+  authority: team_guideline
+  region: GLOBAL
+  owner: Chat Team
+  sections:
+    - section_id: POL-SUP-002-S1
+      heading: First response targets by plan
+      text: >-
+        Chat team working target: first response within 8 business hours for the Business plan and 4 hours for the Enterprise plan.
+
+- doc_id: POL-SUP-003.v1
+  policy_id: POL-SUP-003
+  title: Ticket Priority and Escalation
+  topic: support
+  version: 1
+  status: current
+  effective_date: '2025-09-10'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Support Operations
+  sections:
+    - section_id: POL-SUP-003-S1
+      heading: Priority levels
+      text: >-
+        Priority 1 means the product is unavailable for the whole workspace or data is at risk.
+        Priority 2 means a major feature is broken with no workaround.
+        Priority 3 covers everything else, including how-to questions.
+    - section_id: POL-SUP-003-S2
+      heading: Escalating to engineering
+      text: >-
+        An agent escalates a ticket to engineering when the problem can be reproduced and is not covered by a known issue.
+        The escalation must include steps to reproduce, the workspace ID and the time the problem was seen.
+    - section_id: POL-SUP-003-S3
+      heading: Customer asks for a manager
+      text: >-
+        When a customer asks to speak to a manager, the agent hands the ticket to the shift lead, who replies within 1 business day.
+        The agent does not refuse the request or ask the customer to justify it.
+
+- doc_id: POL-SUP-004.v1
+  policy_id: POL-SUP-004
+  title: Phone Support
+  topic: support
+  version: 1
+  status: retired
+  effective_date: '2024-01-10'
+  retired_date: '2026-01-05'
+  supersedes: null
+  replaced_by: POL-SUP-001
+  authority: company_policy
+  region: GLOBAL
+  owner: Support Operations
+  sections:
+    - section_id: POL-SUP-004-S1
+      heading: Phone line hours
+      text: >-
+        Business and Enterprise customers can call the support phone line Monday to Friday from 09:00 to 17:00 Eastern Time.
+    - section_id: POL-SUP-004-S2
+      heading: Callback requests
+      text: >-
+        Customers on any paid plan can request a phone callback, which is made within 4 hours.
+
+- doc_id: POL-SUP-005.v1
+  policy_id: POL-SUP-005
+  title: Uptime Commitment and Service Credits
+  topic: support
+  version: 1
+  status: retired
+  effective_date: '2024-06-01'
+  retired_date: '2026-06-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Legal
+  sections:
+    - section_id: POL-SUP-005-S1
+      heading: Uptime commitment
+      text: >-
+        We commit to 99.5 percent monthly uptime for Business and Enterprise workspaces.
+    - section_id: POL-SUP-005-S2
+      heading: Service credits
+      text: >-
+        If monthly uptime falls below 99.5 percent, the customer may claim a service credit of 5 percent of the monthly fee.
+
+- doc_id: POL-SUP-005.v2
+  policy_id: POL-SUP-005
+  title: Uptime Commitment and Service Credits
+  topic: support
+  version: 2
+  status: current
+  effective_date: '2026-06-01'
+  supersedes: POL-SUP-005.v1
+  authority: company_policy
+  region: GLOBAL
+  owner: Legal
+  sections:
+    - section_id: POL-SUP-005-S1
+      heading: Uptime commitment
+      text: >-
+        We commit to 99.9 percent monthly uptime for Business and Enterprise workspaces.
+        Scheduled maintenance announced at least 48 hours ahead does not count as downtime.
+    - section_id: POL-SUP-005-S2
+      heading: Service credits
+      text: >-
+        If monthly uptime falls below 99.9 percent, the customer may claim a service credit of 10 percent of the monthly fee,
+        rising to 25 percent if uptime falls below 99.0 percent.
+        Credits are applied to the next invoice and are never paid out in cash.
+    - section_id: POL-SUP-005-S3
+      heading: Claiming a credit
+      text: >-
+        A service credit must be claimed by the workspace owner within 30 days of the end of the affected month.
+        Starter and Team plans are not covered by the uptime commitment.
+
+- doc_id: POL-SUP-006.v1
+  policy_id: POL-SUP-006
+  title: Verifying a Customer's Identity
+  topic: support
+  version: 1
+  status: current
+  effective_date: '2025-12-15'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Support Operations
+  sections:
+    - section_id: POL-SUP-006-S1
+      heading: When verification is required
+      text: >-
+        Identity verification is required before an agent changes an email address, resets two-factor authentication,
+        discusses invoices or shares any account detail with someone who is not signed in.
+    - section_id: POL-SUP-006-S2
+      heading: Verification steps
+      text: >-
+        The customer must confirm two of the following: the last four digits of the card on file, the date and amount of the latest invoice,
+        or a one-time code sent to the account email address.
+        Knowing the workspace name or a member's name is not enough.
+    - section_id: POL-SUP-006-S3
+      heading: Failed verification
+      text: >-
+        After two failed verification attempts the agent stops, makes no changes and notes the ticket.
+        The customer may try again after 24 hours.
+
+- doc_id: POL-SUP-007.v1
+  policy_id: POL-SUP-007
+  title: Abusive Behaviour Towards Staff
+  topic: support
+  version: 1
+  status: current
+  effective_date: '2025-04-28'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Support Operations
+  sections:
+    - section_id: POL-SUP-007-S1
+      heading: Warning the customer
+      text: >-
+        If a customer uses threats, insults or discriminatory language, the agent gives one clear written warning
+        and continues to help if the behaviour stops.
+    - section_id: POL-SUP-007-S2
+      heading: Ending the conversation
+      text: >-
+        If the abuse continues after the warning, the agent may end the chat or stop replying and must tell the shift lead the same day.
+        Repeated abuse can lead to support being limited to email only for 90 days.
+
+# --- product area ---
+- doc_id: POL-PROD-001.v1
+  policy_id: POL-PROD-001
+  title: API Rate Limits
+  topic: product
+  version: 1
+  status: retired
+  effective_date: '2024-04-01'
+  retired_date: '2025-10-15'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Platform Team
+  sections:
+    - section_id: POL-PROD-001-S1
+      heading: Request limits
+      text: >-
+        The public API allows 60 requests per minute per API key on every plan.
+    - section_id: POL-PROD-001-S2
+      heading: Going over the limit
+      text: >-
+        Requests over the limit receive an HTTP 429 response and can be retried after 60 seconds.
+
+- doc_id: POL-PROD-001.v2
+  policy_id: POL-PROD-001
+  title: API Rate Limits
+  topic: product
+  version: 2
+  status: current
+  effective_date: '2025-10-15'
+  supersedes: POL-PROD-001.v1
+  authority: company_policy
+  region: GLOBAL
+  owner: Platform Team
+  sections:
+    - section_id: POL-PROD-001-S1
+      heading: Request limits
+      text: >-
+        The public API allows 120 requests per minute per API key on the Team plan,
+        600 requests per minute on the Business plan and 1,200 on the Enterprise plan.
+        The API is not available on the Starter plan.
+    - section_id: POL-PROD-001-S2
+      heading: Going over the limit
+      text: >-
+        Requests over the limit receive an HTTP 429 response with a Retry-After header that says how many seconds to wait.
+        Repeatedly ignoring the header can lead to the key being paused for 15 minutes.
+    - section_id: POL-PROD-001-S3
+      heading: Requesting a higher limit
+      text: >-
+        Enterprise customers can ask their account manager for a temporary higher rate limit for data migrations.
+        Higher limits are not sold as an add-on for other plans.
+
+- doc_id: POL-PROD-001.v3-draft
+  policy_id: POL-PROD-001
+  title: API Rate Limits
+  topic: product
+  version: 3
+  status: draft
+  effective_date: '2027-03-01'
+  supersedes: POL-PROD-001.v2
+  authority: company_policy
+  region: GLOBAL
+  owner: Platform Team
+  sections:
+    - section_id: POL-PROD-001-S1
+      heading: Request limits
+      text: >-
+        Proposal under review: rate limits would be counted per workspace instead of per API key, at 300 requests per minute on the Team plan.
+
+- doc_id: POL-PROD-002.v1
+  policy_id: POL-PROD-002
+  title: Integrations and Webhooks
+  topic: product
+  version: 1
+  status: current
+  effective_date: '2025-07-22'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Platform Team
+  sections:
+    - section_id: POL-PROD-002-S1
+      heading: Supported integrations
+      text: >-
+        We support the integrations listed in the app directory, including calendar sync, chat notifications and source control links.
+        Integrations built by third parties are supported by their own developers, not by Tallyfern support.
+    - section_id: POL-PROD-002-S2
+      heading: Webhook delivery and retries
+      text: >-
+        A webhook that does not get a 2xx answer within 10 seconds is retried up to 5 times with increasing delays over 24 hours.
+        After 5 failed deliveries in a row the event is dropped and shown in the webhook log.
+    - section_id: POL-PROD-002-S3
+      heading: Disabled webhooks
+      text: >-
+        A webhook endpoint that fails continuously for 7 days is disabled automatically and the admin who created it is emailed.
+        The admin can switch it back on from Settings, Developers, Webhooks.
+
+- doc_id: POL-PROD-003.v1
+  policy_id: POL-PROD-003
+  title: Feature Requests and Beta Programmes
+  topic: product
+  version: 1
+  status: current
+  effective_date: '2025-05-12'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Product Management
+  sections:
+    - section_id: POL-PROD-003-S1
+      heading: Logging a feature request
+      text: >-
+        Agents log every feature request in the feedback board with the customer's plan and the problem they are trying to solve.
+        Agents never promise a delivery date or confirm that a feature is planned unless it is on the public roadmap.
+    - section_id: POL-PROD-003-S2
+      heading: Joining a beta
+      text: >-
+        Workspace owners can opt in to beta features under Settings, Labs.
+        Beta features may change or be withdrawn without notice and are not covered by the uptime commitment.
+    - section_id: POL-PROD-003-S3
+      heading: Support for beta features
+      text: >-
+        Problems with beta features are handled as priority 3 tickets, and feedback goes directly to the product team.
+
+- doc_id: POL-PROD-004.v1
+  policy_id: POL-PROD-004
+  title: Supported Browsers and Mobile Apps
+  topic: product
+  version: 1
+  status: current
+  effective_date: '2026-02-20'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Product Operations
+  sections:
+    - section_id: POL-PROD-004-S1
+      heading: Supported web browsers
+      text: >-
+        The web app is supported on the two most recent major versions of Chrome, Firefox, Safari and Edge.
+        Internet Explorer is not supported.
+    - section_id: POL-PROD-004-S2
+      heading: Mobile apps
+      text: >-
+        The mobile apps need iOS 16 or later, or Android 11 or later.
+        Offline mode on mobile lets users read and edit tasks, and changes sync when the device is back online.
+    - section_id: POL-PROD-004-S3
+      heading: Desktop app
+      text: >-
+        The desktop app is available for macOS 13 or later and Windows 10 or later.
+        There is no desktop app for Linux; Linux users should use the web app.
+
+- doc_id: POL-PROD-005.v1
+  policy_id: POL-PROD-005
+  title: Maintenance Windows and Status Page
+  topic: product
+  version: 1
+  status: current
+  effective_date: '2025-11-25'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Infrastructure
+  sections:
+    - section_id: POL-PROD-005-S1
+      heading: Planned maintenance
+      text: >-
+        Planned maintenance takes place on Sundays between 02:00 and 06:00 UTC.
+        We announce planned maintenance on the status page and by email to owners at least 48 hours ahead.
+    - section_id: POL-PROD-005-S2
+      heading: Status page updates during an outage
+      text: >-
+        During an outage the status page is updated at least every 30 minutes until the problem is resolved.
+        Customers can subscribe to status updates by email or RSS.
+    - section_id: POL-PROD-005-S3
+      heading: Incident report after an outage
+      text: >-
+        For any outage longer than 60 minutes we publish an incident report within 5 business days.
+
+- doc_id: POL-PROD-006.v1
+  policy_id: POL-PROD-006
+  title: Guest Access and External Sharing
+  topic: product
+  version: 1
+  status: current
+  effective_date: '2025-08-18'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Product Operations
+  sections:
+    - section_id: POL-PROD-006-S1
+      heading: Inviting guests
+      text: >-
+        Guests are people outside the company who are invited to a single project.
+        Paid plans include 5 free guests for every paid seat; guests cannot see other projects or the member list.
+    - section_id: POL-PROD-006-S2
+      heading: Public share links
+      text: >-
+        A project can be shared with a public read-only link.
+        Owners can switch public links off for the whole workspace, and links can be given an expiry date and a passcode on the Business plan and above.
+    - section_id: POL-PROD-006-S3
+      heading: Guest access expiry
+      text: >-
+        Guest access ends automatically after 180 days without activity.
+        An admin can renew or remove a guest at any time.
+
+- doc_id: POL-PROD-007.v1
+  policy_id: POL-PROD-007
+  title: Notifications and Email Preferences
+  topic: product
+  version: 1
+  status: current
+  effective_date: '2025-03-03'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Product Operations
+  sections:
+    - section_id: POL-PROD-007-S1
+      heading: Choosing which notifications to receive
+      text: >-
+        Each user sets their own notification preferences under Profile, Notifications, separately for email, mobile push and in-app alerts.
+        A daily digest can replace individual emails.
+    - section_id: POL-PROD-007-S2
+      heading: Unsubscribing from marketing email
+      text: >-
+        Every marketing email has an unsubscribe link that takes effect within 48 hours.
+        Unsubscribing from marketing does not stop billing notices or security alerts, which cannot be switched off.
+    - section_id: POL-PROD-007-S3
+      heading: Do not disturb
+      text: >-
+        Users can set a do-not-disturb schedule that holds push notifications outside their working hours.
+
+- doc_id: POL-PROD-008.v1
+  policy_id: POL-PROD-008
+  title: Training and Onboarding Sessions
+  topic: product
+  version: 1
+  status: current
+  effective_date: '2025-10-06'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Customer Success
+  sections:
+    - section_id: POL-PROD-008-S1
+      heading: Free group webinars
+      text: >-
+        Live group webinars for new users run every Tuesday and are free on every plan.
+        Recordings are available in the help center for 12 months.
+    - section_id: POL-PROD-008-S2
+      heading: Private onboarding sessions
+      text: >-
+        Business customers receive one private 60-minute onboarding session.
+        Enterprise customers receive a tailored onboarding programme led by a customer success manager.
+        Extra private sessions can be bought as a one-time add-on.
+    - section_id: POL-PROD-008-S3
+      heading: Rescheduling a session
+      text: >-
+        A private session can be rescheduled free of charge up to 24 hours before its start time.
+        A session missed without notice counts as used.

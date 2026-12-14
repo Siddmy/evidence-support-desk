@@ -1,0 +1,385 @@
+# Tallyfern help center policies - billing area.
+# Tallyfern is a fictional company; all text was written for this project.
+- doc_id: POL-BILL-001.v1
+  policy_id: POL-BILL-001
+  title: Refund Policy
+  topic: billing
+  version: 1
+  status: retired
+  effective_date: '2024-01-15'
+  retired_date: '2026-03-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Finance Operations
+  sections:
+    - section_id: POL-BILL-001-S1
+      heading: Refund window
+      text: >-
+        Customers on a paid plan may request a full refund within 30 days of the initial purchase.
+        The 30-day refund window applies to both monthly and annual subscriptions.
+        Requests received after 30 days are declined.
+    - section_id: POL-BILL-001-S2
+      heading: How refunds are paid
+      text: >-
+        Approved refunds are returned to the original payment method.
+        Refunds normally appear within 10 business days.
+        We do not issue refunds by cheque or to a different card.
+    - section_id: POL-BILL-001-S3
+      heading: Renewal refunds
+      text: >-
+        Renewal charges are refundable within 30 days of the renewal date
+        provided the workspace has not been used since the renewal.
+
+- doc_id: POL-BILL-001.v2
+  policy_id: POL-BILL-001
+  title: Refund Policy
+  topic: billing
+  version: 2
+  status: current
+  effective_date: '2026-03-01'
+  supersedes: POL-BILL-001.v1
+  authority: company_policy
+  region: GLOBAL
+  owner: Finance Operations
+  sections:
+    - section_id: POL-BILL-001-S1
+      heading: Refund window
+      text: >-
+        Customers on a paid plan may request a full refund within 14 days of the initial purchase.
+        The 14-day refund window applies to both monthly and annual subscriptions.
+        Requests received after 14 days are declined unless a regional addendum applies.
+    - section_id: POL-BILL-001-S2
+      heading: How refunds are paid
+      text: >-
+        Approved refunds are returned to the original payment method only.
+        Card refunds normally appear within 5 to 7 business days, and bank debit refunds within 10 business days.
+        We do not issue refunds by cheque, as account credit by default, or to a different card.
+    - section_id: POL-BILL-001-S3
+      heading: Renewal refunds
+      text: >-
+        An automatic annual renewal can be refunded within 14 days of the renewal date.
+        Monthly renewal charges are not refundable, but the customer can cancel to stop future charges.
+    - section_id: POL-BILL-001-S4
+      heading: Items that are never refunded
+      text: >-
+        Add-on purchases such as extra storage packs, one-time onboarding sessions and
+        usage-based overage fees are not refundable once delivered.
+        Partial months are not refunded when a customer cancels mid-cycle.
+
+- doc_id: POL-BILL-001.EU-v1
+  policy_id: POL-BILL-001
+  title: Refund Policy - EU Addendum
+  topic: billing
+  version: 1
+  status: current
+  effective_date: '2026-03-01'
+  supersedes: null
+  authority: company_policy
+  region: EU
+  owner: Finance Operations
+  sections:
+    - section_id: POL-BILL-001-EU-S1
+      heading: Refund window for EU customers
+      overrides: POL-BILL-001-S1
+      text: >-
+        Customers whose billing address is in the European Union or the European Economic Area
+        may request a full refund within 21 days of the initial purchase.
+        This 21-day window replaces the global 14-day refund window for those customers.
+    - section_id: POL-BILL-001-EU-S2
+      heading: Consumer withdrawal right
+      text: >-
+        EU consumers buying for personal use also keep their statutory 14-day right of withdrawal,
+        which runs alongside the 21-day refund window and does not shorten it.
+        Agents should not ask an EU consumer to give a reason for withdrawing.
+
+- doc_id: POL-BILL-002.v1
+  policy_id: POL-BILL-002
+  title: Plan Changes and Proration
+  topic: billing
+  version: 1
+  status: current
+  effective_date: '2025-06-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Finance Operations
+  sections:
+    - section_id: POL-BILL-002-S1
+      heading: Upgrading a plan
+      text: >-
+        Upgrades take effect immediately.
+        The customer is charged a prorated amount for the remainder of the current billing cycle,
+        calculated per day from the moment of the upgrade.
+    - section_id: POL-BILL-002-S2
+      heading: Downgrading a plan
+      text: >-
+        Downgrades take effect at the end of the current billing cycle.
+        No credit or refund is given for the unused part of the higher plan.
+        Features that are not included in the lower plan become read-only on the downgrade date.
+    - section_id: POL-BILL-002-S3
+      heading: Switching between monthly and annual billing
+      text: >-
+        A workspace can switch from monthly to annual billing at any time, and the unused monthly amount
+        is credited against the first annual invoice.
+        Switching from annual to monthly billing is only possible at the annual renewal date.
+    - section_id: POL-BILL-002-S4
+      heading: Adding seats mid-cycle
+      text: >-
+        Seats added during a billing cycle are charged on a prorated basis on the next invoice.
+        Removed seats stay billable until the end of the cycle and are not credited.
+
+- doc_id: POL-BILL-003.v1
+  policy_id: POL-BILL-003
+  title: Failed Payments and Dunning
+  topic: billing
+  version: 1
+  status: retired
+  effective_date: '2024-05-01'
+  retired_date: '2025-11-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Finance Operations
+  sections:
+    - section_id: POL-BILL-003-S1
+      heading: Retry schedule
+      text: >-
+        When a subscription payment fails we retry the charge 3 times over 7 days.
+        The billing contact receives an email after each failed attempt.
+    - section_id: POL-BILL-003-S2
+      heading: Suspension for non-payment
+      text: >-
+        If all retries fail the workspace is suspended on day 8.
+        A suspended workspace cannot be opened by any member until the balance is paid.
+
+- doc_id: POL-BILL-003.v2
+  policy_id: POL-BILL-003
+  title: Failed Payments and Dunning
+  topic: billing
+  version: 2
+  status: current
+  effective_date: '2025-11-01'
+  supersedes: POL-BILL-003.v1
+  authority: company_policy
+  region: GLOBAL
+  owner: Finance Operations
+  sections:
+    - section_id: POL-BILL-003-S1
+      heading: Retry schedule
+      text: >-
+        When a subscription payment fails we retry the charge 4 times over 14 days, on days 1, 3, 7 and 14.
+        The billing contact and all workspace owners receive an email after each failed attempt.
+    - section_id: POL-BILL-003-S2
+      heading: Suspension for non-payment
+      text: >-
+        If all retries fail the workspace moves to read-only mode on day 15.
+        Members can still view and export content in read-only mode but cannot create or edit anything.
+        Full suspension happens on day 30 if the balance is still unpaid.
+    - section_id: POL-BILL-003-S3
+      heading: Restoring a suspended workspace
+      text: >-
+        Paying the outstanding balance restores full access within one hour.
+        No reactivation fee is charged.
+        Agents may grant a single 7-day grace extension when the customer confirms a payment date in writing.
+
+- doc_id: POL-BILL-004.v1
+  policy_id: POL-BILL-004
+  title: Invoices, Receipts and Tax
+  topic: billing
+  version: 1
+  status: current
+  effective_date: '2025-02-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Finance Operations
+  sections:
+    - section_id: POL-BILL-004-S1
+      heading: Where to find invoices
+      text: >-
+        Invoices and receipts are available to workspace owners and billing admins under Settings, Billing, Invoice history.
+        Each invoice can be downloaded as a PDF.
+        Invoices are also emailed to the billing contact on the day of the charge.
+    - section_id: POL-BILL-004-S2
+      heading: Changing invoice details
+      text: >-
+        The company name, billing address and tax ID shown on future invoices can be edited by a billing admin at any time.
+        An invoice that has already been issued can be corrected and reissued within 60 days of its issue date.
+    - section_id: POL-BILL-004-S3
+      heading: Sales tax and VAT
+      text: >-
+        Prices are shown without tax.
+        Sales tax, VAT or GST is added at checkout based on the billing address.
+        Customers with a valid VAT ID are invoiced under the reverse-charge rule and are not charged VAT.
+    - section_id: POL-BILL-004-S4
+      heading: Tax exemption certificates
+      text: >-
+        Tax-exempt organisations must upload an exemption certificate before the charge is made.
+        Tax already collected can be returned only for invoices issued in the last 90 days.
+
+- doc_id: POL-BILL-005.v1
+  policy_id: POL-BILL-005
+  title: Subscription Cancellation
+  topic: billing
+  version: 1
+  status: current
+  effective_date: '2025-04-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Finance Operations
+  sections:
+    - section_id: POL-BILL-005-S1
+      heading: How to cancel a subscription
+      text: >-
+        A workspace owner can cancel the subscription under Settings, Billing, Cancel plan.
+        Support agents cannot cancel on behalf of a customer unless the owner confirms the request by email from the owner address.
+    - section_id: POL-BILL-005-S2
+      heading: What happens after cancellation
+      text: >-
+        A cancelled subscription stays active until the end of the paid billing period.
+        After that date the workspace is moved to the free Starter plan and paid features are locked.
+        Content is not deleted by cancelling.
+    - section_id: POL-BILL-005-S3
+      heading: Reactivating a cancelled subscription
+      text: >-
+        The owner can reactivate a cancelled subscription at any time by choosing a plan again.
+        If reactivation happens before the end of the paid period, no new charge is made until the next renewal date.
+
+- doc_id: POL-BILL-006.v1
+  policy_id: POL-BILL-006
+  title: Nonprofit and Education Discounts
+  topic: billing
+  version: 1
+  status: current
+  effective_date: '2025-09-01'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Sales Operations
+  sections:
+    - section_id: POL-BILL-006-S1
+      heading: Who qualifies
+      text: >-
+        Registered nonprofit organisations and accredited schools, colleges and universities qualify for a 40 percent discount on the Team and Business plans.
+        Government agencies and political organisations do not qualify.
+    - section_id: POL-BILL-006-S2
+      heading: How to apply
+      text: >-
+        The workspace owner submits proof of status through the discount application form.
+        Applications are reviewed within 5 business days.
+        The discount starts from the next invoice and is not applied to past charges.
+    - section_id: POL-BILL-006-S3
+      heading: Renewal of eligibility
+      text: >-
+        Eligibility is checked again every 12 months.
+        If proof is not renewed within 30 days of the reminder, the workspace returns to standard pricing.
+    - section_id: POL-BILL-006-S4
+      heading: Stacking with other offers
+      text: >-
+        The nonprofit and education discount cannot be combined with promotional coupons, partner pricing or the annual prepayment discount.
+
+- doc_id: POL-BILL-007.v1
+  policy_id: POL-BILL-007
+  title: Payment Methods and Currencies
+  topic: billing
+  version: 1
+  status: current
+  effective_date: '2025-03-10'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Finance Operations
+  sections:
+    - section_id: POL-BILL-007-S1
+      heading: Accepted payment methods
+      text: >-
+        We accept Visa, Mastercard and American Express credit and debit cards on every paid plan.
+        Payment by bank transfer and by purchase order is available only on annual Business and Enterprise plans above 25 seats.
+        We do not accept cash, cheques or cryptocurrency.
+    - section_id: POL-BILL-007-S2
+      heading: Supported currencies
+      text: >-
+        Subscriptions can be billed in US dollars, euros, British pounds or Australian dollars.
+        The billing currency is fixed when the subscription starts and cannot be changed without starting a new subscription.
+    - section_id: POL-BILL-007-S3
+      heading: Updating a card
+      text: >-
+        A billing admin can replace the card on file under Settings, Billing, Payment method.
+        The new card is used for the next charge and for any retry of a failed payment.
+        Agents must never take card numbers over chat, email or phone.
+
+- doc_id: POL-BILL-008.v1
+  policy_id: POL-BILL-008
+  title: Free Trial
+  topic: billing
+  version: 1
+  status: retired
+  effective_date: '2024-02-01'
+  retired_date: '2025-08-15'
+  supersedes: null
+  authority: company_policy
+  region: GLOBAL
+  owner: Growth
+  sections:
+    - section_id: POL-BILL-008-S1
+      heading: Trial length
+      text: >-
+        Every new workspace receives a free 30-day trial of the Business plan.
+        No payment card is required to start the trial.
+    - section_id: POL-BILL-008-S2
+      heading: Trial extensions
+      text: >-
+        Agents may extend a trial by up to 30 extra days on request.
+
+- doc_id: POL-BILL-008.v2
+  policy_id: POL-BILL-008
+  title: Free Trial
+  topic: billing
+  version: 2
+  status: current
+  effective_date: '2025-08-15'
+  supersedes: POL-BILL-008.v1
+  authority: company_policy
+  region: GLOBAL
+  owner: Growth
+  sections:
+    - section_id: POL-BILL-008-S1
+      heading: Trial length
+      text: >-
+        Every new workspace receives a free 14-day trial of the Business plan.
+        No payment card is required to start the trial.
+        Each company domain is limited to one trial.
+    - section_id: POL-BILL-008-S2
+      heading: Trial extensions
+      text: >-
+        Agents may extend a trial once, by up to 7 extra days, when the customer is actively evaluating the product.
+        A second extension needs approval from a sales manager.
+    - section_id: POL-BILL-008-S3
+      heading: When the trial ends
+      text: >-
+        At the end of the trial the workspace moves to the free Starter plan unless a paid plan has been chosen.
+        Content created during the trial is kept, but projects above the Starter limit of 3 become read-only.
+
+- doc_id: POL-BILL-008.v3-draft
+  policy_id: POL-BILL-008
+  title: Free Trial
+  topic: billing
+  version: 3
+  status: draft
+  effective_date: '2027-02-01'
+  supersedes: POL-BILL-008.v2
+  authority: company_policy
+  region: GLOBAL
+  owner: Growth
+  sections:
+    - section_id: POL-BILL-008-S1
+      heading: Trial length
+      text: >-
+        Proposal under review: every new workspace would receive a free 7-day trial of the Business plan,
+        and a payment card would be required to start the trial.
+    - section_id: POL-BILL-008-S2
+      heading: Trial extensions
+      text: >-
+        Proposal under review: trial extensions would no longer be offered by support agents.
