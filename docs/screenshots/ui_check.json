@@ -1,0 +1,38 @@
+{
+  "server": "local uvicorn server",
+  "transport": "relayed through the script (UI_CHECK_RELAY=1)",
+  "checks_passed": [
+    "page loads; header shows corpus counts; system dropdown is filled from /systems",
+    "Ask button: answer, exact citation, highlighted quote, 5 ranked evidence cards with term contributions",
+    "stale question: retired notice + current answer; toggle reveals filtered-out retired versions",
+    "toggle off hides the filtered-out panel again",
+    "region selector EU: regional addendum is cited, overridden global section listed as filtered out",
+    "region selector back to auto: global section cited with a regional-addendum note",
+    "vague question: clarification panel with candidate topics",
+    "clicking a candidate topic re-asks the question with that topic added",
+    "off-topic question: clarification instead of an answer",
+    "system selector (bm25) and evidence-count selector (3) are applied",
+    "embedded instruction is quoted as text (HTML tags shown literally, not rendered), cited to POL-SEC-002-S2",
+    "example chip fills the question box and asks",
+    "misspelt question: the spelling note shows what was searched for, and the question is answered",
+    "two-word question with one clear match is answered; no spelling note when nothing was corrected",
+    "Enter key submits the question",
+    "empty question shows a validation message and sends nothing",
+    "policies tab: topic filter, search box, version detail with conflict reasons",
+    "evaluation tab: systems comparison, per-category table, failure cases, system selector",
+    "tab buttons switch between Ask, Policies and Evaluation",
+    "the UI page makes no requests to any other host (works offline)",
+    "no JavaScript errors in the browser console during the whole run"
+  ],
+  "screenshots": [
+    "01_home.png",
+    "02_answer_with_citation.png",
+    "03_retired_notice_and_filtered_versions.png",
+    "04_regional_override.png",
+    "05_clarification.png",
+    "06_embedded_instruction_quoted_as_text.png",
+    "07_policy_versions_and_conflicts.png",
+    "08_evaluation_tab.png",
+    "09_spelling_correction.png"
+  ]
+}
