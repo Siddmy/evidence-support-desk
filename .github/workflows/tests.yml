@@ -1,4 +1,4 @@
-# Not yet run on GitHub: this workflow has only been checked by running the same commands locally.
+# Runs lint, the corpus check and the pytest suite on every push to main and on pull requests.
 name: tests
 
 on:

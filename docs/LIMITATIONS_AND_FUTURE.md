@@ -5,7 +5,6 @@
 | Item | Status |
 |---|---|
 | Docker image (`Dockerfile`, `docker-compose.yml`) | UNTESTED. Not built or run yet. |
-| GitHub Actions workflow | Not yet run on GitHub. The same commands were run locally. |
 | macOS | Not run on a Mac. Developed and tested on Linux with Python 3.12.3; the quickstart uses only standard `venv` and `pip` commands. |
 | Real support tickets | Never evaluated on real customer or agent questions. |
 | Load, concurrency, long uptime | Not tested. Latency was measured one request at a time, in-process. |
@@ -99,5 +98,5 @@
    candidates did not lower the dev cost and took about 7 seconds per question on 2 CPU threads. Worth
    repeating with a model trained on policy-style text and with real questions.
 6. Put authority before date in conflict resolution, or reject the conflict at validation time.
-7. Run the Docker image and the CI workflow, add a load test.
+7. Build and run the Docker image, add a load test.
 8. Log questions, outcomes and agent feedback; monitor abstention rate and retired-notice rate.

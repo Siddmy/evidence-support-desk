@@ -156,8 +156,7 @@ atomic swap when policies change, and monitoring of abstention and retired-notic
 proposed design is in the architecture document, clearly marked as not deployed.
 
 **20. What is untested?**
-The Docker files have never been built, the GitHub Actions workflow has never run on GitHub, it
-has not been run on macOS, there was no load test, and it has never seen a real ticket. `docs/VERIFICATION.md`
+The Docker files have never been built, it has not been run on macOS, there was no load test, and it has never seen a real ticket. `docs/VERIFICATION.md`
 lists what was verified by running it and what was not.
 
 ## Two portfolio bullets
