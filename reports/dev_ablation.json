@@ -1,0 +1,4965 @@
+{
+  "generated_utc": "2026-12-14T05:35:42Z",
+  "data": "data/eval/dev.jsonl and data/eval/dev_short_probe.jsonl only",
+  "variants": {
+    "baseline_config": {
+      "config": "config/systems_baseline.json",
+      "spelling_normalisation": false
+    },
+    "baseline_config_plus_spelling": {
+      "config": "config/systems_baseline.json",
+      "spelling_normalisation": true
+    },
+    "final_config_without_spelling": {
+      "config": "config/systems.json",
+      "spelling_normalisation": false
+    },
+    "final_config": {
+      "config": "config/systems.json",
+      "spelling_normalisation": true
+    }
+  },
+  "systems": {
+    "hybrid_embed": {
+      "baseline_config": {
+        "weights": {
+          "bm25": 0.2,
+          "tfidf_char": 0.2,
+          "embed": 0.6
+        },
+        "thresholds": {
+          "min_score": 0.34,
+          "min_margin": 0.03,
+          "stale_delta": 0.0,
+          "min_terms": 3,
+          "short_min_score": null,
+          "short_min_margin": null
+        },
+        "dev": {
+          "overall": {
+            "n": 75,
+            "n_answerable": 57,
+            "n_should_abstain": 18,
+            "recall_at_3": 0.9649,
+            "mrr": 0.9184,
+            "citation_correct": 0.8246,
+            "citation_precision_when_answered": 0.94,
+            "abstained_when_should_answer": 7,
+            "unnecessary_abstentions": 2,
+            "wrong_section_cited": 3,
+            "answered_when_should_abstain": 1,
+            "false_abstain_rate": 0.1228,
+            "false_answer_rate": 0.0556,
+            "end_to_end_accuracy": 0.8533,
+            "retired_notice_recall": 0.875,
+            "retired_notice_false_alarms": 0
+          },
+          "by_category": {
+            "ambiguous": {
+              "n": 8,
+              "n_answerable": 0,
+              "n_should_abstain": 8,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 1,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.125,
+              "end_to_end_accuracy": 0.875,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "direct": {
+              "n": 9,
+              "n_answerable": 9,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "no_answer": {
+              "n": 10,
+              "n_answerable": 0,
+              "n_should_abstain": 10,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.0,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "paraphrase": {
+              "n": 25,
+              "n_answerable": 25,
+              "n_should_abstain": 0,
+              "recall_at_3": 0.92,
+              "mrr": 0.834,
+              "citation_correct": 0.68,
+              "citation_precision_when_answered": 0.85,
+              "abstained_when_should_answer": 5,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 3,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.2,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.68,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "regional": {
+              "n": 4,
+              "n_answerable": 4,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "stale": {
+              "n": 8,
+              "n_answerable": 8,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": 0.875,
+              "retired_notice_false_alarms": 0
+            },
+            "typo": {
+              "n": 11,
+              "n_answerable": 11,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 0.9545,
+              "citation_correct": 0.8182,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 2,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.1818,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.8182,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            }
+          },
+          "errors": [
+            {
+              "id": "Q005",
+              "category": "paraphrase",
+              "question": "When does a move to a cheaper plan kick in?",
+              "expected_sections": [
+                "POL-BILL-002-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-002-S1",
+                "POL-BILL-002-S2",
+                "POL-SUP-003-S3"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.3096952491168381,
+              "margin": 0.07248074013921277,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q007",
+              "category": "paraphrase",
+              "question": "How often do we try the card again after it gets declined?",
+              "expected_sections": [
+                "POL-BILL-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-BILL-003-S1",
+                "POL-BILL-006-S3"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.3015563289986873,
+              "margin": 0.0042856002432561935,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q013",
+              "category": "paraphrase",
+              "question": "Can I as an agent end a customer's plan for them if they ask in chat?",
+              "expected_sections": [
+                "POL-BILL-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-003-S3",
+              "top3": [
+                "POL-SUP-003-S3",
+                "POL-SUP-007-S2",
+                "POL-PROD-003-S1"
+              ],
+              "rank_of_expected": 10,
+              "top_score": 0.38235687961920023,
+              "margin": 0.06459660607944318,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q017",
+              "category": "paraphrase",
+              "question": "Do we take wire payments?",
+              "expected_sections": [
+                "POL-BILL-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-007-S1",
+                "POL-BILL-007-S3",
+                "POL-BILL-002-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.3048322655144728,
+              "margin": 0.08505014555740548,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q038",
+              "category": "paraphrase",
+              "question": "What happens when a team runs out of storage space?",
+              "expected_sections": [
+                "POL-DATA-006-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-DATA-006-S2",
+              "top3": [
+                "POL-DATA-006-S2",
+                "POL-DATA-006-S3",
+                "POL-DATA-002-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.43605460749666547,
+              "margin": 0.1538014860080293,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q042",
+              "category": "paraphrase",
+              "question": "How much do we pay researchers who find a security hole?",
+              "expected_sections": [
+                "POL-SEC-003-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SEC-003-S3",
+                "POL-SEC-003-S2",
+                "POL-SEC-003-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.33963619807941525,
+              "margin": 0.16916482216032147,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q043",
+              "category": "paraphrase",
+              "question": "Customer lost their API key, can support show it to them again?",
+              "expected_sections": [
+                "POL-SEC-004-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SEC-004-S3",
+              "top3": [
+                "POL-SEC-004-S3",
+                "POL-SEC-004-S1",
+                "POL-SEC-004-S2"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.47989579509169844,
+              "margin": 0.1439302088870853,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q051",
+              "category": "paraphrase",
+              "question": "What makes a ticket a P1?",
+              "expected_sections": [
+                "POL-SUP-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-002-S2",
+                "POL-SUP-003-S3",
+                "POL-SUP-006-S3"
+              ],
+              "rank_of_expected": 4,
+              "top_score": 0.29028492686133417,
+              "margin": 0.01181891496638926,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q067",
+              "category": "typo",
+              "question": "how do i resett my pasword",
+              "expected_sections": [
+                "POL-ACCT-001-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "question_too_vague",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-001-S1",
+                "POL-ACCT-001-S4",
+                "POL-ACCT-001-S3"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.3498939307794251,
+              "margin": 0.11885262451488832,
+              "n_terms": 2,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q080",
+              "category": "typo",
+              "question": "singel sign on setup steps",
+              "expected_sections": [
+                "POL-ACCT-006-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-006-S1",
+                "POL-ACCT-006-S2",
+                "POL-SEC-005-S2"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.24184114949853835,
+              "margin": 0.03870790847333583,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q120",
+              "category": "ambiguous",
+              "question": "What are the limits on the Team plan?",
+              "expected_sections": [],
+              "expect_abstain": true,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-ACCT-005-S4",
+              "top3": [
+                "POL-ACCT-005-S4",
+                "POL-PROD-001-S1",
+                "POL-PROD-001-S3"
+              ],
+              "rank_of_expected": null,
+              "top_score": 0.5191730636160256,
+              "margin": 0.06771295403006306,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            }
+          ]
+        },
+        "short_probe": {
+          "overall": {
+            "n": 26,
+            "n_answerable": 18,
+            "n_should_abstain": 8,
+            "recall_at_3": 1.0,
+            "mrr": 1.0,
+            "citation_correct": 0.0,
+            "citation_precision_when_answered": null,
+            "abstained_when_should_answer": 18,
+            "unnecessary_abstentions": 18,
+            "wrong_section_cited": 0,
+            "answered_when_should_abstain": 0,
+            "false_abstain_rate": 1.0,
+            "false_answer_rate": 0.0,
+            "end_to_end_accuracy": 0.3077,
+            "retired_notice_recall": null,
+            "retired_notice_false_alarms": 0
+          }
+        }
+      },
+      "baseline_config_plus_spelling": {
+        "weights": {
+          "bm25": 0.2,
+          "tfidf_char": 0.2,
+          "embed": 0.6
+        },
+        "thresholds": {
+          "min_score": 0.34,
+          "min_margin": 0.03,
+          "stale_delta": 0.0,
+          "min_terms": 3,
+          "short_min_score": null,
+          "short_min_margin": null
+        },
+        "dev": {
+          "overall": {
+            "n": 75,
+            "n_answerable": 57,
+            "n_should_abstain": 18,
+            "recall_at_3": 0.9649,
+            "mrr": 0.9272,
+            "citation_correct": 0.8421,
+            "citation_precision_when_answered": 0.9412,
+            "abstained_when_should_answer": 6,
+            "unnecessary_abstentions": 2,
+            "wrong_section_cited": 3,
+            "answered_when_should_abstain": 1,
+            "false_abstain_rate": 0.1053,
+            "false_answer_rate": 0.0556,
+            "end_to_end_accuracy": 0.8667,
+            "retired_notice_recall": 0.875,
+            "retired_notice_false_alarms": 0
+          },
+          "by_category": {
+            "ambiguous": {
+              "n": 8,
+              "n_answerable": 0,
+              "n_should_abstain": 8,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 1,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.125,
+              "end_to_end_accuracy": 0.875,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "direct": {
+              "n": 9,
+              "n_answerable": 9,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "no_answer": {
+              "n": 10,
+              "n_answerable": 0,
+              "n_should_abstain": 10,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.0,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "paraphrase": {
+              "n": 25,
+              "n_answerable": 25,
+              "n_should_abstain": 0,
+              "recall_at_3": 0.92,
+              "mrr": 0.834,
+              "citation_correct": 0.68,
+              "citation_precision_when_answered": 0.85,
+              "abstained_when_should_answer": 5,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 3,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.2,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.68,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "regional": {
+              "n": 4,
+              "n_answerable": 4,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "stale": {
+              "n": 8,
+              "n_answerable": 8,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": 0.875,
+              "retired_notice_false_alarms": 0
+            },
+            "typo": {
+              "n": 11,
+              "n_answerable": 11,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 0.9091,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 1,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0909,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.9091,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            }
+          },
+          "errors": [
+            {
+              "id": "Q005",
+              "category": "paraphrase",
+              "question": "When does a move to a cheaper plan kick in?",
+              "expected_sections": [
+                "POL-BILL-002-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-002-S1",
+                "POL-BILL-002-S2",
+                "POL-SUP-003-S3"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.3096952491168381,
+              "margin": 0.07248074013921277,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q007",
+              "category": "paraphrase",
+              "question": "How often do we try the card again after it gets declined?",
+              "expected_sections": [
+                "POL-BILL-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-BILL-003-S1",
+                "POL-BILL-006-S3"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.3015563289986873,
+              "margin": 0.0042856002432561935,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q013",
+              "category": "paraphrase",
+              "question": "Can I as an agent end a customer's plan for them if they ask in chat?",
+              "expected_sections": [
+                "POL-BILL-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-003-S3",
+              "top3": [
+                "POL-SUP-003-S3",
+                "POL-SUP-007-S2",
+                "POL-PROD-003-S1"
+              ],
+              "rank_of_expected": 10,
+              "top_score": 0.38235687961920023,
+              "margin": 0.06459660607944318,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q017",
+              "category": "paraphrase",
+              "question": "Do we take wire payments?",
+              "expected_sections": [
+                "POL-BILL-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-007-S1",
+                "POL-BILL-007-S3",
+                "POL-BILL-002-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.3048322655144728,
+              "margin": 0.08505014555740548,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q038",
+              "category": "paraphrase",
+              "question": "What happens when a team runs out of storage space?",
+              "expected_sections": [
+                "POL-DATA-006-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-DATA-006-S2",
+              "top3": [
+                "POL-DATA-006-S2",
+                "POL-DATA-006-S3",
+                "POL-DATA-002-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.43605460749666547,
+              "margin": 0.1538014860080293,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q042",
+              "category": "paraphrase",
+              "question": "How much do we pay researchers who find a security hole?",
+              "expected_sections": [
+                "POL-SEC-003-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SEC-003-S3",
+                "POL-SEC-003-S2",
+                "POL-SEC-003-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.33963619807941525,
+              "margin": 0.16916482216032147,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q043",
+              "category": "paraphrase",
+              "question": "Customer lost their API key, can support show it to them again?",
+              "expected_sections": [
+                "POL-SEC-004-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SEC-004-S3",
+              "top3": [
+                "POL-SEC-004-S3",
+                "POL-SEC-004-S1",
+                "POL-SEC-004-S2"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.47989579509169844,
+              "margin": 0.1439302088870853,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q051",
+              "category": "paraphrase",
+              "question": "What makes a ticket a P1?",
+              "expected_sections": [
+                "POL-SUP-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-002-S2",
+                "POL-SUP-003-S3",
+                "POL-SUP-006-S3"
+              ],
+              "rank_of_expected": 4,
+              "top_score": 0.29028492686133417,
+              "margin": 0.01181891496638926,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q067",
+              "category": "typo",
+              "question": "how do i resett my pasword",
+              "expected_sections": [
+                "POL-ACCT-001-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "question_too_vague",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-001-S1",
+                "POL-ACCT-001-S3",
+                "POL-ACCT-001-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.5791235152845351,
+              "margin": 0.3011251112270183,
+              "n_terms": 2,
+              "retired_notice": false,
+              "searched_as": "how do i resett my password",
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q120",
+              "category": "ambiguous",
+              "question": "What are the limits on the Team plan?",
+              "expected_sections": [],
+              "expect_abstain": true,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-ACCT-005-S4",
+              "top3": [
+                "POL-ACCT-005-S4",
+                "POL-PROD-001-S1",
+                "POL-PROD-001-S3"
+              ],
+              "rank_of_expected": null,
+              "top_score": 0.5191730636160256,
+              "margin": 0.06771295403006306,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            }
+          ]
+        },
+        "short_probe": {
+          "overall": {
+            "n": 26,
+            "n_answerable": 18,
+            "n_should_abstain": 8,
+            "recall_at_3": 1.0,
+            "mrr": 1.0,
+            "citation_correct": 0.0,
+            "citation_precision_when_answered": null,
+            "abstained_when_should_answer": 18,
+            "unnecessary_abstentions": 18,
+            "wrong_section_cited": 0,
+            "answered_when_should_abstain": 0,
+            "false_abstain_rate": 1.0,
+            "false_answer_rate": 0.0,
+            "end_to_end_accuracy": 0.3077,
+            "retired_notice_recall": null,
+            "retired_notice_false_alarms": 0
+          }
+        }
+      },
+      "final_config_without_spelling": {
+        "weights": {
+          "bm25": 0.2,
+          "tfidf_char": 0.2,
+          "embed": 0.6
+        },
+        "thresholds": {
+          "min_score": 0.34,
+          "min_margin": 0.04,
+          "stale_delta": 0.0,
+          "min_terms": 2,
+          "short_min_score": 0.36,
+          "short_min_margin": 0.22
+        },
+        "dev": {
+          "overall": {
+            "n": 75,
+            "n_answerable": 57,
+            "n_should_abstain": 18,
+            "recall_at_3": 0.9649,
+            "mrr": 0.9184,
+            "citation_correct": 0.8246,
+            "citation_precision_when_answered": 0.94,
+            "abstained_when_should_answer": 7,
+            "unnecessary_abstentions": 2,
+            "wrong_section_cited": 3,
+            "answered_when_should_abstain": 1,
+            "false_abstain_rate": 0.1228,
+            "false_answer_rate": 0.0556,
+            "end_to_end_accuracy": 0.8533,
+            "retired_notice_recall": 0.875,
+            "retired_notice_false_alarms": 0
+          },
+          "by_category": {
+            "ambiguous": {
+              "n": 8,
+              "n_answerable": 0,
+              "n_should_abstain": 8,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 1,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.125,
+              "end_to_end_accuracy": 0.875,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "direct": {
+              "n": 9,
+              "n_answerable": 9,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "no_answer": {
+              "n": 10,
+              "n_answerable": 0,
+              "n_should_abstain": 10,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.0,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "paraphrase": {
+              "n": 25,
+              "n_answerable": 25,
+              "n_should_abstain": 0,
+              "recall_at_3": 0.92,
+              "mrr": 0.834,
+              "citation_correct": 0.68,
+              "citation_precision_when_answered": 0.85,
+              "abstained_when_should_answer": 5,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 3,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.2,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.68,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "regional": {
+              "n": 4,
+              "n_answerable": 4,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "stale": {
+              "n": 8,
+              "n_answerable": 8,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": 0.875,
+              "retired_notice_false_alarms": 0
+            },
+            "typo": {
+              "n": 11,
+              "n_answerable": 11,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 0.9545,
+              "citation_correct": 0.8182,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 2,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.1818,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.8182,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            }
+          },
+          "errors": [
+            {
+              "id": "Q005",
+              "category": "paraphrase",
+              "question": "When does a move to a cheaper plan kick in?",
+              "expected_sections": [
+                "POL-BILL-002-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-002-S1",
+                "POL-BILL-002-S2",
+                "POL-SUP-003-S3"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.3096952491168381,
+              "margin": 0.07248074013921277,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q007",
+              "category": "paraphrase",
+              "question": "How often do we try the card again after it gets declined?",
+              "expected_sections": [
+                "POL-BILL-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-BILL-003-S1",
+                "POL-BILL-006-S3"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.3015563289986873,
+              "margin": 0.0042856002432561935,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q013",
+              "category": "paraphrase",
+              "question": "Can I as an agent end a customer's plan for them if they ask in chat?",
+              "expected_sections": [
+                "POL-BILL-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-003-S3",
+              "top3": [
+                "POL-SUP-003-S3",
+                "POL-SUP-007-S2",
+                "POL-PROD-003-S1"
+              ],
+              "rank_of_expected": 10,
+              "top_score": 0.38235687961920023,
+              "margin": 0.06459660607944318,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q017",
+              "category": "paraphrase",
+              "question": "Do we take wire payments?",
+              "expected_sections": [
+                "POL-BILL-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-007-S1",
+                "POL-BILL-007-S3",
+                "POL-BILL-002-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.3048322655144728,
+              "margin": 0.08505014555740548,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q038",
+              "category": "paraphrase",
+              "question": "What happens when a team runs out of storage space?",
+              "expected_sections": [
+                "POL-DATA-006-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-DATA-006-S2",
+              "top3": [
+                "POL-DATA-006-S2",
+                "POL-DATA-006-S3",
+                "POL-DATA-002-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.43605460749666547,
+              "margin": 0.1538014860080293,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q042",
+              "category": "paraphrase",
+              "question": "How much do we pay researchers who find a security hole?",
+              "expected_sections": [
+                "POL-SEC-003-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SEC-003-S3",
+                "POL-SEC-003-S2",
+                "POL-SEC-003-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.33963619807941525,
+              "margin": 0.16916482216032147,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q043",
+              "category": "paraphrase",
+              "question": "Customer lost their API key, can support show it to them again?",
+              "expected_sections": [
+                "POL-SEC-004-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SEC-004-S3",
+              "top3": [
+                "POL-SEC-004-S3",
+                "POL-SEC-004-S1",
+                "POL-SEC-004-S2"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.47989579509169844,
+              "margin": 0.1439302088870853,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q051",
+              "category": "paraphrase",
+              "question": "What makes a ticket a P1?",
+              "expected_sections": [
+                "POL-SUP-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-002-S2",
+                "POL-SUP-003-S3",
+                "POL-SUP-006-S3"
+              ],
+              "rank_of_expected": 4,
+              "top_score": 0.29028492686133417,
+              "margin": 0.01181891496638926,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q067",
+              "category": "typo",
+              "question": "how do i resett my pasword",
+              "expected_sections": [
+                "POL-ACCT-001-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "question_too_vague",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-001-S1",
+                "POL-ACCT-001-S4",
+                "POL-ACCT-001-S3"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.3498939307794251,
+              "margin": 0.11885262451488832,
+              "n_terms": 2,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q080",
+              "category": "typo",
+              "question": "singel sign on setup steps",
+              "expected_sections": [
+                "POL-ACCT-006-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-006-S1",
+                "POL-ACCT-006-S2",
+                "POL-SEC-005-S2"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.24184114949853835,
+              "margin": 0.03870790847333583,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q120",
+              "category": "ambiguous",
+              "question": "What are the limits on the Team plan?",
+              "expected_sections": [],
+              "expect_abstain": true,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-ACCT-005-S4",
+              "top3": [
+                "POL-ACCT-005-S4",
+                "POL-PROD-001-S1",
+                "POL-PROD-001-S3"
+              ],
+              "rank_of_expected": null,
+              "top_score": 0.5191730636160256,
+              "margin": 0.06771295403006306,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            }
+          ]
+        },
+        "short_probe": {
+          "overall": {
+            "n": 26,
+            "n_answerable": 18,
+            "n_should_abstain": 8,
+            "recall_at_3": 1.0,
+            "mrr": 1.0,
+            "citation_correct": 0.8333,
+            "citation_precision_when_answered": 1.0,
+            "abstained_when_should_answer": 3,
+            "unnecessary_abstentions": 3,
+            "wrong_section_cited": 0,
+            "answered_when_should_abstain": 0,
+            "false_abstain_rate": 0.1667,
+            "false_answer_rate": 0.0,
+            "end_to_end_accuracy": 0.8846,
+            "retired_notice_recall": null,
+            "retired_notice_false_alarms": 0
+          }
+        }
+      },
+      "final_config": {
+        "weights": {
+          "bm25": 0.2,
+          "tfidf_char": 0.2,
+          "embed": 0.6
+        },
+        "thresholds": {
+          "min_score": 0.34,
+          "min_margin": 0.04,
+          "stale_delta": 0.0,
+          "min_terms": 2,
+          "short_min_score": 0.36,
+          "short_min_margin": 0.22
+        },
+        "dev": {
+          "overall": {
+            "n": 75,
+            "n_answerable": 57,
+            "n_should_abstain": 18,
+            "recall_at_3": 0.9649,
+            "mrr": 0.9272,
+            "citation_correct": 0.8596,
+            "citation_precision_when_answered": 0.9423,
+            "abstained_when_should_answer": 5,
+            "unnecessary_abstentions": 1,
+            "wrong_section_cited": 3,
+            "answered_when_should_abstain": 1,
+            "false_abstain_rate": 0.0877,
+            "false_answer_rate": 0.0556,
+            "end_to_end_accuracy": 0.88,
+            "retired_notice_recall": 0.875,
+            "retired_notice_false_alarms": 0
+          },
+          "by_category": {
+            "ambiguous": {
+              "n": 8,
+              "n_answerable": 0,
+              "n_should_abstain": 8,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 1,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.125,
+              "end_to_end_accuracy": 0.875,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "direct": {
+              "n": 9,
+              "n_answerable": 9,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "no_answer": {
+              "n": 10,
+              "n_answerable": 0,
+              "n_should_abstain": 10,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.0,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "paraphrase": {
+              "n": 25,
+              "n_answerable": 25,
+              "n_should_abstain": 0,
+              "recall_at_3": 0.92,
+              "mrr": 0.834,
+              "citation_correct": 0.68,
+              "citation_precision_when_answered": 0.85,
+              "abstained_when_should_answer": 5,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 3,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.2,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.68,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "regional": {
+              "n": 4,
+              "n_answerable": 4,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "stale": {
+              "n": 8,
+              "n_answerable": 8,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": 0.875,
+              "retired_notice_false_alarms": 0
+            },
+            "typo": {
+              "n": 11,
+              "n_answerable": 11,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            }
+          },
+          "errors": [
+            {
+              "id": "Q005",
+              "category": "paraphrase",
+              "question": "When does a move to a cheaper plan kick in?",
+              "expected_sections": [
+                "POL-BILL-002-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-002-S1",
+                "POL-BILL-002-S2",
+                "POL-SUP-003-S3"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.3096952491168381,
+              "margin": 0.07248074013921277,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q007",
+              "category": "paraphrase",
+              "question": "How often do we try the card again after it gets declined?",
+              "expected_sections": [
+                "POL-BILL-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-BILL-003-S1",
+                "POL-BILL-006-S3"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.3015563289986873,
+              "margin": 0.0042856002432561935,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q013",
+              "category": "paraphrase",
+              "question": "Can I as an agent end a customer's plan for them if they ask in chat?",
+              "expected_sections": [
+                "POL-BILL-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-003-S3",
+              "top3": [
+                "POL-SUP-003-S3",
+                "POL-SUP-007-S2",
+                "POL-PROD-003-S1"
+              ],
+              "rank_of_expected": 10,
+              "top_score": 0.38235687961920023,
+              "margin": 0.06459660607944318,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q017",
+              "category": "paraphrase",
+              "question": "Do we take wire payments?",
+              "expected_sections": [
+                "POL-BILL-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-007-S1",
+                "POL-BILL-007-S3",
+                "POL-BILL-002-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.3048322655144728,
+              "margin": 0.08505014555740548,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q038",
+              "category": "paraphrase",
+              "question": "What happens when a team runs out of storage space?",
+              "expected_sections": [
+                "POL-DATA-006-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-DATA-006-S2",
+              "top3": [
+                "POL-DATA-006-S2",
+                "POL-DATA-006-S3",
+                "POL-DATA-002-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.43605460749666547,
+              "margin": 0.1538014860080293,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q042",
+              "category": "paraphrase",
+              "question": "How much do we pay researchers who find a security hole?",
+              "expected_sections": [
+                "POL-SEC-003-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SEC-003-S3",
+                "POL-SEC-003-S2",
+                "POL-SEC-003-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.33963619807941525,
+              "margin": 0.16916482216032147,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q043",
+              "category": "paraphrase",
+              "question": "Customer lost their API key, can support show it to them again?",
+              "expected_sections": [
+                "POL-SEC-004-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SEC-004-S3",
+              "top3": [
+                "POL-SEC-004-S3",
+                "POL-SEC-004-S1",
+                "POL-SEC-004-S2"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.47989579509169844,
+              "margin": 0.1439302088870853,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q051",
+              "category": "paraphrase",
+              "question": "What makes a ticket a P1?",
+              "expected_sections": [
+                "POL-SUP-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-002-S2",
+                "POL-SUP-003-S3",
+                "POL-SUP-006-S3"
+              ],
+              "rank_of_expected": 4,
+              "top_score": 0.29028492686133417,
+              "margin": 0.01181891496638926,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q120",
+              "category": "ambiguous",
+              "question": "What are the limits on the Team plan?",
+              "expected_sections": [],
+              "expect_abstain": true,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-ACCT-005-S4",
+              "top3": [
+                "POL-ACCT-005-S4",
+                "POL-PROD-001-S1",
+                "POL-PROD-001-S3"
+              ],
+              "rank_of_expected": null,
+              "top_score": 0.5191730636160256,
+              "margin": 0.06771295403006306,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            }
+          ]
+        },
+        "short_probe": {
+          "overall": {
+            "n": 26,
+            "n_answerable": 18,
+            "n_should_abstain": 8,
+            "recall_at_3": 1.0,
+            "mrr": 1.0,
+            "citation_correct": 0.9444,
+            "citation_precision_when_answered": 1.0,
+            "abstained_when_should_answer": 1,
+            "unnecessary_abstentions": 1,
+            "wrong_section_cited": 0,
+            "answered_when_should_abstain": 0,
+            "false_abstain_rate": 0.0556,
+            "false_answer_rate": 0.0,
+            "end_to_end_accuracy": 0.9615,
+            "retired_notice_recall": null,
+            "retired_notice_false_alarms": 0
+          }
+        }
+      }
+    },
+    "hybrid_tfidf": {
+      "baseline_config": {
+        "weights": {
+          "tfidf_word": 0.5,
+          "tfidf_char": 0.5
+        },
+        "thresholds": {
+          "min_score": 0.2,
+          "min_margin": 0.005,
+          "stale_delta": 0.0,
+          "min_terms": 3,
+          "short_min_score": null,
+          "short_min_margin": null
+        },
+        "dev": {
+          "overall": {
+            "n": 75,
+            "n_answerable": 57,
+            "n_should_abstain": 18,
+            "recall_at_3": 0.8596,
+            "mrr": 0.8114,
+            "citation_correct": 0.7193,
+            "citation_precision_when_answered": 0.8367,
+            "abstained_when_should_answer": 8,
+            "unnecessary_abstentions": 2,
+            "wrong_section_cited": 8,
+            "answered_when_should_abstain": 3,
+            "false_abstain_rate": 0.1404,
+            "false_answer_rate": 0.1667,
+            "end_to_end_accuracy": 0.7467,
+            "retired_notice_recall": 0.875,
+            "retired_notice_false_alarms": 2
+          },
+          "by_category": {
+            "ambiguous": {
+              "n": 8,
+              "n_answerable": 0,
+              "n_should_abstain": 8,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 1,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.125,
+              "end_to_end_accuracy": 0.875,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 1
+            },
+            "direct": {
+              "n": 9,
+              "n_answerable": 9,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "no_answer": {
+              "n": 10,
+              "n_answerable": 0,
+              "n_should_abstain": 10,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 2,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.2,
+              "end_to_end_accuracy": 0.8,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "paraphrase": {
+              "n": 25,
+              "n_answerable": 25,
+              "n_should_abstain": 0,
+              "recall_at_3": 0.68,
+              "mrr": 0.5899,
+              "citation_correct": 0.44,
+              "citation_precision_when_answered": 0.5789,
+              "abstained_when_should_answer": 6,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 8,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.24,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.44,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 1
+            },
+            "regional": {
+              "n": 4,
+              "n_answerable": 4,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "stale": {
+              "n": 8,
+              "n_answerable": 8,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": 0.875,
+              "retired_notice_false_alarms": 0
+            },
+            "typo": {
+              "n": 11,
+              "n_answerable": 11,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 0.9545,
+              "citation_correct": 0.8182,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 2,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.1818,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.8182,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            }
+          },
+          "errors": [
+            {
+              "id": "Q001",
+              "category": "paraphrase",
+              "question": "A customer wants their money back two weeks after buying. Until when can they ask?",
+              "expected_sections": [
+                "POL-BILL-001-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-SUP-003-S3",
+                "POL-ACCT-002-S3"
+              ],
+              "rank_of_expected": 30,
+              "top_score": 0.1570899250613993,
+              "margin": 0.004456230073813572,
+              "n_terms": 10,
+              "retired_notice": true,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q002",
+              "category": "paraphrase",
+              "question": "How long does it take for a reimbursement to show up on the customer's card?",
+              "expected_sections": [
+                "POL-BILL-001-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-007-S3",
+                "POL-SUP-006-S2",
+                "POL-DATA-003-S2"
+              ],
+              "rank_of_expected": 9,
+              "top_score": 0.1546523439610516,
+              "margin": 0.023501471358229387,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q005",
+              "category": "paraphrase",
+              "question": "When does a move to a cheaper plan kick in?",
+              "expected_sections": [
+                "POL-BILL-002-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-008-S3",
+                "POL-BILL-005-S2",
+                "POL-DATA-005-S2"
+              ],
+              "rank_of_expected": 7,
+              "top_score": 0.1733459627776287,
+              "margin": 0.047736990472842966,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q006",
+              "category": "paraphrase",
+              "question": "Can someone on yearly billing go to paying month by month right now?",
+              "expected_sections": [
+                "POL-BILL-002-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-002-S3",
+                "POL-DATA-002-S3",
+                "POL-SUP-006-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.12328406988011625,
+              "margin": 0.03246551035418126,
+              "n_terms": 8,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q007",
+              "category": "paraphrase",
+              "question": "How often do we try the card again after it gets declined?",
+              "expected_sections": [
+                "POL-BILL-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-006-S3",
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-BILL-001-S1",
+                "POL-ACCT-003-S3"
+              ],
+              "rank_of_expected": 15,
+              "top_score": 0.21160784961408857,
+              "margin": 0.08225558754952572,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q009",
+              "category": "paraphrase",
+              "question": "How quickly is access back once an overdue bill is settled?",
+              "expected_sections": [
+                "POL-BILL-003-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-PROD-006-S3",
+                "POL-SEC-004-S1",
+                "POL-PROD-002-S3"
+              ],
+              "rank_of_expected": 17,
+              "top_score": 0.11211069274423904,
+              "margin": 0.0020092429759367564,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q013",
+              "category": "paraphrase",
+              "question": "Can I as an agent end a customer's plan for them if they ask in chat?",
+              "expected_sections": [
+                "POL-BILL-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-003-S3",
+              "top3": [
+                "POL-SUP-003-S3",
+                "POL-PROD-003-S1",
+                "POL-SEC-004-S3"
+              ],
+              "rank_of_expected": 17,
+              "top_score": 0.20854729466829147,
+              "margin": 0.011397055566564784,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q015",
+              "category": "paraphrase",
+              "question": "What percent off do charities get?",
+              "expected_sections": [
+                "POL-BILL-006-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-005-S2",
+                "POL-DATA-006-S3",
+                "POL-BILL-006-S1"
+              ],
+              "rank_of_expected": 3,
+              "top_score": 0.18187685647117285,
+              "margin": 0.027022297775761955,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q017",
+              "category": "paraphrase",
+              "question": "Do we take wire payments?",
+              "expected_sections": [
+                "POL-BILL-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-BILL-007-S3",
+              "top3": [
+                "POL-BILL-007-S3",
+                "POL-BILL-003-S1",
+                "POL-BILL-007-S1"
+              ],
+              "rank_of_expected": 3,
+              "top_score": 0.24409096363736438,
+              "margin": 0.08284379006292292,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q030",
+              "category": "paraphrase",
+              "question": "How does someone switch the email address on their login?",
+              "expected_sections": [
+                "POL-ACCT-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-ACCT-007-S3",
+              "top3": [
+                "POL-ACCT-007-S3",
+                "POL-ACCT-007-S1",
+                "POL-SUP-006-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.24101408460026846,
+              "margin": 0.04483277569173663,
+              "n_terms": 5,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q038",
+              "category": "paraphrase",
+              "question": "What happens when a team runs out of storage space?",
+              "expected_sections": [
+                "POL-DATA-006-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-DATA-006-S2",
+              "top3": [
+                "POL-DATA-006-S2",
+                "POL-DATA-006-S3",
+                "POL-BILL-005-S2"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.24071955883091695,
+              "margin": 0.12408803153988134,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q042",
+              "category": "paraphrase",
+              "question": "How much do we pay researchers who find a security hole?",
+              "expected_sections": [
+                "POL-SEC-003-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SEC-003-S1",
+              "top3": [
+                "POL-SEC-003-S1",
+                "POL-SEC-003-S3",
+                "POL-SEC-001-S3"
+              ],
+              "rank_of_expected": 56,
+              "top_score": 0.2178867931829349,
+              "margin": 0.11625886027400362,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q051",
+              "category": "paraphrase",
+              "question": "What makes a ticket a P1?",
+              "expected_sections": [
+                "POL-SUP-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-006-S3",
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-SEC-004-S3",
+                "POL-SUP-003-S3"
+              ],
+              "rank_of_expected": 11,
+              "top_score": 0.20677570384615523,
+              "margin": 0.05934352104699478,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q062",
+              "category": "paraphrase",
+              "question": "Can a private onboarding session be moved to another day?",
+              "expected_sections": [
+                "POL-PROD-008-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-PROD-008-S2",
+              "top3": [
+                "POL-PROD-008-S2",
+                "POL-PROD-008-S3",
+                "POL-PROD-008-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.4807169866612404,
+              "margin": 0.32869287535782116,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q067",
+              "category": "typo",
+              "question": "how do i resett my pasword",
+              "expected_sections": [
+                "POL-ACCT-001-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "question_too_vague",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-001-S1",
+                "POL-ACCT-001-S4",
+                "POL-ACCT-001-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.2746381087834611,
+              "margin": 0.15734119582477413,
+              "n_terms": 2,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q080",
+              "category": "typo",
+              "question": "singel sign on setup steps",
+              "expected_sections": [
+                "POL-ACCT-006-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-002-S2",
+                "POL-ACCT-006-S2",
+                "POL-ACCT-006-S3"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.1453670034448124,
+              "margin": 0.008794307811332114,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q117",
+              "category": "ambiguous",
+              "question": "What happens after 30 days?",
+              "expected_sections": [],
+              "expect_abstain": true,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-BILL-005-S2",
+              "top3": [
+                "POL-BILL-005-S2",
+                "POL-DATA-002-S1",
+                "POL-BILL-003-S2"
+              ],
+              "rank_of_expected": null,
+              "top_score": 0.25124775433055374,
+              "margin": 0.06100316944698986,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q130",
+              "category": "no_answer",
+              "question": "What is the CEO's home address?",
+              "expected_sections": [],
+              "expect_abstain": true,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-ACCT-007-S3",
+              "top3": [
+                "POL-ACCT-007-S3",
+                "POL-ACCT-007-S1",
+                "POL-ACCT-007-S2"
+              ],
+              "rank_of_expected": null,
+              "top_score": 0.23752136415289815,
+              "margin": 0.07367842554595627,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q145",
+              "category": "no_answer",
+              "question": "What time does the cafeteria open?",
+              "expected_sections": [],
+              "expect_abstain": true,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-002-S2",
+              "top3": [
+                "POL-SUP-002-S2",
+                "POL-SUP-001-S2",
+                "POL-SEC-001-S2"
+              ],
+              "rank_of_expected": null,
+              "top_score": 0.2043314357849258,
+              "margin": 0.05493361428922591,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            }
+          ]
+        },
+        "short_probe": {
+          "overall": {
+            "n": 26,
+            "n_answerable": 18,
+            "n_should_abstain": 8,
+            "recall_at_3": 1.0,
+            "mrr": 1.0,
+            "citation_correct": 0.0,
+            "citation_precision_when_answered": null,
+            "abstained_when_should_answer": 18,
+            "unnecessary_abstentions": 18,
+            "wrong_section_cited": 0,
+            "answered_when_should_abstain": 0,
+            "false_abstain_rate": 1.0,
+            "false_answer_rate": 0.0,
+            "end_to_end_accuracy": 0.3077,
+            "retired_notice_recall": null,
+            "retired_notice_false_alarms": 1
+          }
+        }
+      },
+      "baseline_config_plus_spelling": {
+        "weights": {
+          "tfidf_word": 0.5,
+          "tfidf_char": 0.5
+        },
+        "thresholds": {
+          "min_score": 0.2,
+          "min_margin": 0.005,
+          "stale_delta": 0.0,
+          "min_terms": 3,
+          "short_min_score": null,
+          "short_min_margin": null
+        },
+        "dev": {
+          "overall": {
+            "n": 75,
+            "n_answerable": 57,
+            "n_should_abstain": 18,
+            "recall_at_3": 0.8596,
+            "mrr": 0.8201,
+            "citation_correct": 0.7368,
+            "citation_precision_when_answered": 0.84,
+            "abstained_when_should_answer": 7,
+            "unnecessary_abstentions": 2,
+            "wrong_section_cited": 8,
+            "answered_when_should_abstain": 3,
+            "false_abstain_rate": 0.1228,
+            "false_answer_rate": 0.1667,
+            "end_to_end_accuracy": 0.76,
+            "retired_notice_recall": 0.875,
+            "retired_notice_false_alarms": 2
+          },
+          "by_category": {
+            "ambiguous": {
+              "n": 8,
+              "n_answerable": 0,
+              "n_should_abstain": 8,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 1,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.125,
+              "end_to_end_accuracy": 0.875,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 1
+            },
+            "direct": {
+              "n": 9,
+              "n_answerable": 9,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "no_answer": {
+              "n": 10,
+              "n_answerable": 0,
+              "n_should_abstain": 10,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 2,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.2,
+              "end_to_end_accuracy": 0.8,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "paraphrase": {
+              "n": 25,
+              "n_answerable": 25,
+              "n_should_abstain": 0,
+              "recall_at_3": 0.68,
+              "mrr": 0.5899,
+              "citation_correct": 0.44,
+              "citation_precision_when_answered": 0.5789,
+              "abstained_when_should_answer": 6,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 8,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.24,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.44,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 1
+            },
+            "regional": {
+              "n": 4,
+              "n_answerable": 4,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "stale": {
+              "n": 8,
+              "n_answerable": 8,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": 0.875,
+              "retired_notice_false_alarms": 0
+            },
+            "typo": {
+              "n": 11,
+              "n_answerable": 11,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 0.9091,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 1,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0909,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.9091,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            }
+          },
+          "errors": [
+            {
+              "id": "Q001",
+              "category": "paraphrase",
+              "question": "A customer wants their money back two weeks after buying. Until when can they ask?",
+              "expected_sections": [
+                "POL-BILL-001-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-SUP-003-S3",
+                "POL-ACCT-002-S3"
+              ],
+              "rank_of_expected": 30,
+              "top_score": 0.1570899250613993,
+              "margin": 0.004456230073813572,
+              "n_terms": 10,
+              "retired_notice": true,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q002",
+              "category": "paraphrase",
+              "question": "How long does it take for a reimbursement to show up on the customer's card?",
+              "expected_sections": [
+                "POL-BILL-001-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-007-S3",
+                "POL-SUP-006-S2",
+                "POL-DATA-003-S2"
+              ],
+              "rank_of_expected": 9,
+              "top_score": 0.1546523439610516,
+              "margin": 0.023501471358229387,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q005",
+              "category": "paraphrase",
+              "question": "When does a move to a cheaper plan kick in?",
+              "expected_sections": [
+                "POL-BILL-002-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-008-S3",
+                "POL-BILL-005-S2",
+                "POL-DATA-005-S2"
+              ],
+              "rank_of_expected": 7,
+              "top_score": 0.1733459627776287,
+              "margin": 0.047736990472842966,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q006",
+              "category": "paraphrase",
+              "question": "Can someone on yearly billing go to paying month by month right now?",
+              "expected_sections": [
+                "POL-BILL-002-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-002-S3",
+                "POL-DATA-002-S3",
+                "POL-SUP-006-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.12328406988011625,
+              "margin": 0.03246551035418126,
+              "n_terms": 8,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q007",
+              "category": "paraphrase",
+              "question": "How often do we try the card again after it gets declined?",
+              "expected_sections": [
+                "POL-BILL-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-006-S3",
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-BILL-001-S1",
+                "POL-ACCT-003-S3"
+              ],
+              "rank_of_expected": 15,
+              "top_score": 0.21160784961408857,
+              "margin": 0.08225558754952572,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q009",
+              "category": "paraphrase",
+              "question": "How quickly is access back once an overdue bill is settled?",
+              "expected_sections": [
+                "POL-BILL-003-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-PROD-006-S3",
+                "POL-SEC-004-S1",
+                "POL-PROD-002-S3"
+              ],
+              "rank_of_expected": 17,
+              "top_score": 0.11211069274423904,
+              "margin": 0.0020092429759367564,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q013",
+              "category": "paraphrase",
+              "question": "Can I as an agent end a customer's plan for them if they ask in chat?",
+              "expected_sections": [
+                "POL-BILL-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-003-S3",
+              "top3": [
+                "POL-SUP-003-S3",
+                "POL-PROD-003-S1",
+                "POL-SEC-004-S3"
+              ],
+              "rank_of_expected": 17,
+              "top_score": 0.20854729466829147,
+              "margin": 0.011397055566564784,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q015",
+              "category": "paraphrase",
+              "question": "What percent off do charities get?",
+              "expected_sections": [
+                "POL-BILL-006-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-005-S2",
+                "POL-DATA-006-S3",
+                "POL-BILL-006-S1"
+              ],
+              "rank_of_expected": 3,
+              "top_score": 0.18187685647117285,
+              "margin": 0.027022297775761955,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q017",
+              "category": "paraphrase",
+              "question": "Do we take wire payments?",
+              "expected_sections": [
+                "POL-BILL-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-BILL-007-S3",
+              "top3": [
+                "POL-BILL-007-S3",
+                "POL-BILL-003-S1",
+                "POL-BILL-007-S1"
+              ],
+              "rank_of_expected": 3,
+              "top_score": 0.24409096363736438,
+              "margin": 0.08284379006292292,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q030",
+              "category": "paraphrase",
+              "question": "How does someone switch the email address on their login?",
+              "expected_sections": [
+                "POL-ACCT-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-ACCT-007-S3",
+              "top3": [
+                "POL-ACCT-007-S3",
+                "POL-ACCT-007-S1",
+                "POL-SUP-006-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.24101408460026846,
+              "margin": 0.04483277569173663,
+              "n_terms": 5,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q038",
+              "category": "paraphrase",
+              "question": "What happens when a team runs out of storage space?",
+              "expected_sections": [
+                "POL-DATA-006-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-DATA-006-S2",
+              "top3": [
+                "POL-DATA-006-S2",
+                "POL-DATA-006-S3",
+                "POL-BILL-005-S2"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.24071955883091695,
+              "margin": 0.12408803153988134,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q042",
+              "category": "paraphrase",
+              "question": "How much do we pay researchers who find a security hole?",
+              "expected_sections": [
+                "POL-SEC-003-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SEC-003-S1",
+              "top3": [
+                "POL-SEC-003-S1",
+                "POL-SEC-003-S3",
+                "POL-SEC-001-S3"
+              ],
+              "rank_of_expected": 56,
+              "top_score": 0.2178867931829349,
+              "margin": 0.11625886027400362,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q051",
+              "category": "paraphrase",
+              "question": "What makes a ticket a P1?",
+              "expected_sections": [
+                "POL-SUP-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-006-S3",
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-SEC-004-S3",
+                "POL-SUP-003-S3"
+              ],
+              "rank_of_expected": 11,
+              "top_score": 0.20677570384615523,
+              "margin": 0.05934352104699478,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q062",
+              "category": "paraphrase",
+              "question": "Can a private onboarding session be moved to another day?",
+              "expected_sections": [
+                "POL-PROD-008-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-PROD-008-S2",
+              "top3": [
+                "POL-PROD-008-S2",
+                "POL-PROD-008-S3",
+                "POL-PROD-008-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.4807169866612404,
+              "margin": 0.32869287535782116,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q067",
+              "category": "typo",
+              "question": "how do i resett my pasword",
+              "expected_sections": [
+                "POL-ACCT-001-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "question_too_vague",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-001-S1",
+                "POL-ACCT-001-S3",
+                "POL-ACCT-001-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.3427537489720115,
+              "margin": 0.15417255347305858,
+              "n_terms": 2,
+              "retired_notice": false,
+              "searched_as": "how do i resett my password",
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q117",
+              "category": "ambiguous",
+              "question": "What happens after 30 days?",
+              "expected_sections": [],
+              "expect_abstain": true,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-BILL-005-S2",
+              "top3": [
+                "POL-BILL-005-S2",
+                "POL-DATA-002-S1",
+                "POL-BILL-003-S2"
+              ],
+              "rank_of_expected": null,
+              "top_score": 0.25124775433055374,
+              "margin": 0.06100316944698986,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q130",
+              "category": "no_answer",
+              "question": "What is the CEO's home address?",
+              "expected_sections": [],
+              "expect_abstain": true,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-ACCT-007-S3",
+              "top3": [
+                "POL-ACCT-007-S3",
+                "POL-ACCT-007-S1",
+                "POL-ACCT-007-S2"
+              ],
+              "rank_of_expected": null,
+              "top_score": 0.23752136415289815,
+              "margin": 0.07367842554595627,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q145",
+              "category": "no_answer",
+              "question": "What time does the cafeteria open?",
+              "expected_sections": [],
+              "expect_abstain": true,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-SUP-002-S2",
+              "top3": [
+                "POL-SUP-002-S2",
+                "POL-SUP-001-S2",
+                "POL-SEC-001-S2"
+              ],
+              "rank_of_expected": null,
+              "top_score": 0.2043314357849258,
+              "margin": 0.05493361428922591,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            }
+          ]
+        },
+        "short_probe": {
+          "overall": {
+            "n": 26,
+            "n_answerable": 18,
+            "n_should_abstain": 8,
+            "recall_at_3": 1.0,
+            "mrr": 1.0,
+            "citation_correct": 0.0,
+            "citation_precision_when_answered": null,
+            "abstained_when_should_answer": 18,
+            "unnecessary_abstentions": 18,
+            "wrong_section_cited": 0,
+            "answered_when_should_abstain": 0,
+            "false_abstain_rate": 1.0,
+            "false_answer_rate": 0.0,
+            "end_to_end_accuracy": 0.3077,
+            "retired_notice_recall": null,
+            "retired_notice_false_alarms": 1
+          }
+        }
+      },
+      "final_config_without_spelling": {
+        "weights": {
+          "tfidf_word": 0.4,
+          "tfidf_char": 0.6
+        },
+        "thresholds": {
+          "min_score": 0.3,
+          "min_margin": 0.03,
+          "stale_delta": 0.0,
+          "min_terms": 2,
+          "short_min_score": 0.32,
+          "short_min_margin": 0.16
+        },
+        "dev": {
+          "overall": {
+            "n": 75,
+            "n_answerable": 57,
+            "n_should_abstain": 18,
+            "recall_at_3": 0.8596,
+            "mrr": 0.8118,
+            "citation_correct": 0.5439,
+            "citation_precision_when_answered": 0.9688,
+            "abstained_when_should_answer": 25,
+            "unnecessary_abstentions": 12,
+            "wrong_section_cited": 1,
+            "answered_when_should_abstain": 0,
+            "false_abstain_rate": 0.4386,
+            "false_answer_rate": 0.0,
+            "end_to_end_accuracy": 0.6533,
+            "retired_notice_recall": 0.875,
+            "retired_notice_false_alarms": 1
+          },
+          "by_category": {
+            "ambiguous": {
+              "n": 8,
+              "n_answerable": 0,
+              "n_should_abstain": 8,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.0,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 1
+            },
+            "direct": {
+              "n": 9,
+              "n_answerable": 9,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 0.8889,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 1,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.1111,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.8889,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "no_answer": {
+              "n": 10,
+              "n_answerable": 0,
+              "n_should_abstain": 10,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.0,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "paraphrase": {
+              "n": 25,
+              "n_answerable": 25,
+              "n_should_abstain": 0,
+              "recall_at_3": 0.68,
+              "mrr": 0.5909,
+              "citation_correct": 0.24,
+              "citation_precision_when_answered": 0.8571,
+              "abstained_when_should_answer": 18,
+              "unnecessary_abstentions": 6,
+              "wrong_section_cited": 1,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.72,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.24,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "regional": {
+              "n": 4,
+              "n_answerable": 4,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 0.75,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 1,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.25,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.75,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "stale": {
+              "n": 8,
+              "n_answerable": 8,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": 0.875,
+              "retired_notice_false_alarms": 0
+            },
+            "typo": {
+              "n": 11,
+              "n_answerable": 11,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 0.9545,
+              "citation_correct": 0.5455,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 5,
+              "unnecessary_abstentions": 4,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.4545,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.5455,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            }
+          },
+          "errors": [
+            {
+              "id": "Q001",
+              "category": "paraphrase",
+              "question": "A customer wants their money back two weeks after buying. Until when can they ask?",
+              "expected_sections": [
+                "POL-BILL-001-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-SUP-003-S3",
+                "POL-ACCT-002-S3"
+              ],
+              "rank_of_expected": 29,
+              "top_score": 0.1598893556185258,
+              "margin": 0.01762548331467856,
+              "n_terms": 10,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q002",
+              "category": "paraphrase",
+              "question": "How long does it take for a reimbursement to show up on the customer's card?",
+              "expected_sections": [
+                "POL-BILL-001-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-007-S3",
+                "POL-SUP-006-S2",
+                "POL-SUP-006-S3"
+              ],
+              "rank_of_expected": 9,
+              "top_score": 0.15434463915631655,
+              "margin": 0.012707862415833382,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q005",
+              "category": "paraphrase",
+              "question": "When does a move to a cheaper plan kick in?",
+              "expected_sections": [
+                "POL-BILL-002-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-008-S3",
+                "POL-BILL-005-S2",
+                "POL-ACCT-005-S4"
+              ],
+              "rank_of_expected": 7,
+              "top_score": 0.17340890246820867,
+              "margin": 0.053290910746436285,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q006",
+              "category": "paraphrase",
+              "question": "Can someone on yearly billing go to paying month by month right now?",
+              "expected_sections": [
+                "POL-BILL-002-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-002-S3",
+                "POL-DATA-002-S3",
+                "POL-SUP-006-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.13944478870640234,
+              "margin": 0.04256821231663399,
+              "n_terms": 8,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q007",
+              "category": "paraphrase",
+              "question": "How often do we try the card again after it gets declined?",
+              "expected_sections": [
+                "POL-BILL-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-BILL-001-S1",
+                "POL-ACCT-003-S3"
+              ],
+              "rank_of_expected": 12,
+              "top_score": 0.20600530921958082,
+              "margin": 0.06834672333610664,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q009",
+              "category": "paraphrase",
+              "question": "How quickly is access back once an overdue bill is settled?",
+              "expected_sections": [
+                "POL-BILL-003-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-PROD-006-S3",
+                "POL-SEC-004-S1",
+                "POL-DATA-003-S2"
+              ],
+              "rank_of_expected": 17,
+              "top_score": 0.11544269812095115,
+              "margin": 0.003073585125287201,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q013",
+              "category": "paraphrase",
+              "question": "Can I as an agent end a customer's plan for them if they ask in chat?",
+              "expected_sections": [
+                "POL-BILL-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-003-S3",
+                "POL-PROD-003-S1",
+                "POL-SUP-006-S3"
+              ],
+              "rank_of_expected": 15,
+              "top_score": 0.21368637020271547,
+              "margin": 0.01097304056384757,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q015",
+              "category": "paraphrase",
+              "question": "What percent off do charities get?",
+              "expected_sections": [
+                "POL-BILL-006-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-005-S2",
+                "POL-DATA-006-S3",
+                "POL-BILL-006-S1"
+              ],
+              "rank_of_expected": 3,
+              "top_score": 0.18507800957660264,
+              "margin": 0.0270399260525013,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q017",
+              "category": "paraphrase",
+              "question": "Do we take wire payments?",
+              "expected_sections": [
+                "POL-BILL-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-007-S3",
+                "POL-BILL-003-S1",
+                "POL-BILL-007-S1"
+              ],
+              "rank_of_expected": 3,
+              "top_score": 0.2504140616784585,
+              "margin": 0.07987781488581092,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q020",
+              "category": "paraphrase",
+              "question": "How many wrong password tries before someone gets locked out?",
+              "expected_sections": [
+                "POL-ACCT-001-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-001-S2",
+                "POL-ACCT-001-S3",
+                "POL-ACCT-001-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.20689101370156177,
+              "margin": 0.046408092434086445,
+              "n_terms": 8,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q021",
+              "category": "direct",
+              "question": "What is the minimum length for a password?",
+              "expected_sections": [
+                "POL-ACCT-001-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-001-S3",
+                "POL-ACCT-001-S1",
+                "POL-ACCT-001-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.21803280100240127,
+              "margin": 0.07642092947566456,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q026",
+              "category": "paraphrase",
+              "question": "Do read-only people take up a paid seat?",
+              "expected_sections": [
+                "POL-ACCT-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-005-S1",
+                "POL-PROD-006-S1",
+                "POL-BILL-003-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.22714488055932752,
+              "margin": 0.039175613298994744,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q030",
+              "category": "paraphrase",
+              "question": "How does someone switch the email address on their login?",
+              "expected_sections": [
+                "POL-ACCT-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-007-S1",
+                "POL-ACCT-007-S3",
+                "POL-DATA-004-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.23473143675684705,
+              "margin": 0.03817760414923649,
+              "n_terms": 5,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q034",
+              "category": "paraphrase",
+              "question": "An admin deleted a project by mistake three weeks ago, can they bring it back themselves?",
+              "expected_sections": [
+                "POL-DATA-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-DATA-003-S1",
+                "POL-DATA-003-S2",
+                "POL-ACCT-004-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.2351657646109977,
+              "margin": 0.0987059758806216,
+              "n_terms": 10,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q036",
+              "category": "paraphrase",
+              "question": "Which countries can workspace data be hosted in?",
+              "expected_sections": [
+                "POL-DATA-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-DATA-005-S1",
+                "POL-ACCT-004-S2",
+                "POL-DATA-005-S3"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.21368689695916687,
+              "margin": 0.0677648126264346,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q038",
+              "category": "paraphrase",
+              "question": "What happens when a team runs out of storage space?",
+              "expected_sections": [
+                "POL-DATA-006-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-DATA-006-S2",
+                "POL-DATA-006-S3",
+                "POL-BILL-005-S2"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.2513570414610958,
+              "margin": 0.12381710876105992,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q042",
+              "category": "paraphrase",
+              "question": "How much do we pay researchers who find a security hole?",
+              "expected_sections": [
+                "POL-SEC-003-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SEC-003-S1",
+                "POL-SEC-003-S3",
+                "POL-SEC-001-S3"
+              ],
+              "rank_of_expected": 56,
+              "top_score": 0.23134257292014307,
+              "margin": 0.12110410328410974,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q051",
+              "category": "paraphrase",
+              "question": "What makes a ticket a P1?",
+              "expected_sections": [
+                "POL-SUP-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-SEC-004-S3",
+                "POL-SUP-003-S3"
+              ],
+              "rank_of_expected": 11,
+              "top_score": 0.2108008208141518,
+              "margin": 0.05754237195428255,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q055",
+              "category": "paraphrase",
+              "question": "What response does the API give when you send too many requests?",
+              "expected_sections": [
+                "POL-PROD-001-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-002-S2",
+                "POL-PROD-001-S2",
+                "POL-DATA-004-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.2209238481885083,
+              "margin": 0.007005486765629149,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q062",
+              "category": "paraphrase",
+              "question": "Can a private onboarding session be moved to another day?",
+              "expected_sections": [
+                "POL-PROD-008-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-PROD-008-S2",
+              "top3": [
+                "POL-PROD-008-S2",
+                "POL-PROD-008-S3",
+                "POL-PROD-008-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.49385703866226294,
+              "margin": 0.3357631172246841,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q067",
+              "category": "typo",
+              "question": "how do i resett my pasword",
+              "expected_sections": [
+                "POL-ACCT-001-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-001-S1",
+                "POL-ACCT-001-S4",
+                "POL-ACCT-001-S3"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.2855893321651666,
+              "margin": 0.1671012268914397,
+              "n_terms": 2,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q071",
+              "category": "typo",
+              "question": "tranfer ownrship to another admin",
+              "expected_sections": [
+                "POL-ACCT-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-003-S1",
+                "POL-DATA-005-S2",
+                "POL-SUP-001-S3"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.2379458229660363,
+              "margin": 0.040603354430811506,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q080",
+              "category": "typo",
+              "question": "singel sign on setup steps",
+              "expected_sections": [
+                "POL-ACCT-006-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-002-S2",
+                "POL-ACCT-006-S2",
+                "POL-ACCT-006-S3"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.14955161542643727,
+              "margin": 0.0067517650876834645,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q085",
+              "category": "typo",
+              "question": "sesion timeout lenght",
+              "expected_sections": [
+                "POL-SEC-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SEC-005-S1",
+                "POL-PROD-008-S3",
+                "POL-PROD-008-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.2874255571832706,
+              "margin": 0.20493949845895648,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q088",
+              "category": "typo",
+              "question": "mobil app minimum ios version",
+              "expected_sections": [
+                "POL-PROD-004-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-PROD-004-S2",
+                "POL-PROD-004-S1",
+                "POL-PROD-004-S3"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.22773239064986045,
+              "margin": 0.13871571497955693,
+              "n_terms": 5,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q110",
+              "category": "regional",
+              "question": "A customer in Ireland asks how often a failed payment is retried",
+              "expected_sections": [
+                "POL-BILL-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-003-S1",
+                "POL-BILL-003-S2",
+                "POL-PROD-002-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.2596076800494663,
+              "margin": 0.04761310404284952,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            }
+          ]
+        },
+        "short_probe": {
+          "overall": {
+            "n": 26,
+            "n_answerable": 18,
+            "n_should_abstain": 8,
+            "recall_at_3": 1.0,
+            "mrr": 1.0,
+            "citation_correct": 0.6667,
+            "citation_precision_when_answered": 1.0,
+            "abstained_when_should_answer": 6,
+            "unnecessary_abstentions": 6,
+            "wrong_section_cited": 0,
+            "answered_when_should_abstain": 0,
+            "false_abstain_rate": 0.3333,
+            "false_answer_rate": 0.0,
+            "end_to_end_accuracy": 0.7692,
+            "retired_notice_recall": null,
+            "retired_notice_false_alarms": 1
+          }
+        }
+      },
+      "final_config": {
+        "weights": {
+          "tfidf_word": 0.4,
+          "tfidf_char": 0.6
+        },
+        "thresholds": {
+          "min_score": 0.3,
+          "min_margin": 0.03,
+          "stale_delta": 0.0,
+          "min_terms": 2,
+          "short_min_score": 0.32,
+          "short_min_margin": 0.16
+        },
+        "dev": {
+          "overall": {
+            "n": 75,
+            "n_answerable": 57,
+            "n_should_abstain": 18,
+            "recall_at_3": 0.8596,
+            "mrr": 0.8206,
+            "citation_correct": 0.614,
+            "citation_precision_when_answered": 0.9722,
+            "abstained_when_should_answer": 21,
+            "unnecessary_abstentions": 9,
+            "wrong_section_cited": 1,
+            "answered_when_should_abstain": 0,
+            "false_abstain_rate": 0.3684,
+            "false_answer_rate": 0.0,
+            "end_to_end_accuracy": 0.7067,
+            "retired_notice_recall": 0.875,
+            "retired_notice_false_alarms": 1
+          },
+          "by_category": {
+            "ambiguous": {
+              "n": 8,
+              "n_answerable": 0,
+              "n_should_abstain": 8,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.0,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 1
+            },
+            "direct": {
+              "n": 9,
+              "n_answerable": 9,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 0.8889,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 1,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.1111,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.8889,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "no_answer": {
+              "n": 10,
+              "n_answerable": 0,
+              "n_should_abstain": 10,
+              "recall_at_3": null,
+              "mrr": null,
+              "citation_correct": null,
+              "citation_precision_when_answered": null,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": null,
+              "false_answer_rate": 0.0,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "paraphrase": {
+              "n": 25,
+              "n_answerable": 25,
+              "n_should_abstain": 0,
+              "recall_at_3": 0.68,
+              "mrr": 0.5909,
+              "citation_correct": 0.24,
+              "citation_precision_when_answered": 0.8571,
+              "abstained_when_should_answer": 18,
+              "unnecessary_abstentions": 6,
+              "wrong_section_cited": 1,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.72,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.24,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "regional": {
+              "n": 4,
+              "n_answerable": 4,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 0.75,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 1,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.25,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.75,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            },
+            "stale": {
+              "n": 8,
+              "n_answerable": 8,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 1.0,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 0,
+              "unnecessary_abstentions": 0,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 1.0,
+              "retired_notice_recall": 0.875,
+              "retired_notice_false_alarms": 0
+            },
+            "typo": {
+              "n": 11,
+              "n_answerable": 11,
+              "n_should_abstain": 0,
+              "recall_at_3": 1.0,
+              "mrr": 1.0,
+              "citation_correct": 0.9091,
+              "citation_precision_when_answered": 1.0,
+              "abstained_when_should_answer": 1,
+              "unnecessary_abstentions": 1,
+              "wrong_section_cited": 0,
+              "answered_when_should_abstain": 0,
+              "false_abstain_rate": 0.0909,
+              "false_answer_rate": null,
+              "end_to_end_accuracy": 0.9091,
+              "retired_notice_recall": null,
+              "retired_notice_false_alarms": 0
+            }
+          },
+          "errors": [
+            {
+              "id": "Q001",
+              "category": "paraphrase",
+              "question": "A customer wants their money back two weeks after buying. Until when can they ask?",
+              "expected_sections": [
+                "POL-BILL-001-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-SUP-003-S3",
+                "POL-ACCT-002-S3"
+              ],
+              "rank_of_expected": 29,
+              "top_score": 0.1598893556185258,
+              "margin": 0.01762548331467856,
+              "n_terms": 10,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q002",
+              "category": "paraphrase",
+              "question": "How long does it take for a reimbursement to show up on the customer's card?",
+              "expected_sections": [
+                "POL-BILL-001-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-007-S3",
+                "POL-SUP-006-S2",
+                "POL-SUP-006-S3"
+              ],
+              "rank_of_expected": 9,
+              "top_score": 0.15434463915631655,
+              "margin": 0.012707862415833382,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q005",
+              "category": "paraphrase",
+              "question": "When does a move to a cheaper plan kick in?",
+              "expected_sections": [
+                "POL-BILL-002-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-008-S3",
+                "POL-BILL-005-S2",
+                "POL-ACCT-005-S4"
+              ],
+              "rank_of_expected": 7,
+              "top_score": 0.17340890246820867,
+              "margin": 0.053290910746436285,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q006",
+              "category": "paraphrase",
+              "question": "Can someone on yearly billing go to paying month by month right now?",
+              "expected_sections": [
+                "POL-BILL-002-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-002-S3",
+                "POL-DATA-002-S3",
+                "POL-SUP-006-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.13944478870640234,
+              "margin": 0.04256821231663399,
+              "n_terms": 8,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q007",
+              "category": "paraphrase",
+              "question": "How often do we try the card again after it gets declined?",
+              "expected_sections": [
+                "POL-BILL-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-BILL-001-S1",
+                "POL-ACCT-003-S3"
+              ],
+              "rank_of_expected": 12,
+              "top_score": 0.20600530921958082,
+              "margin": 0.06834672333610664,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q009",
+              "category": "paraphrase",
+              "question": "How quickly is access back once an overdue bill is settled?",
+              "expected_sections": [
+                "POL-BILL-003-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-PROD-006-S3",
+                "POL-SEC-004-S1",
+                "POL-DATA-003-S2"
+              ],
+              "rank_of_expected": 17,
+              "top_score": 0.11544269812095115,
+              "margin": 0.003073585125287201,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q013",
+              "category": "paraphrase",
+              "question": "Can I as an agent end a customer's plan for them if they ask in chat?",
+              "expected_sections": [
+                "POL-BILL-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-003-S3",
+                "POL-PROD-003-S1",
+                "POL-SUP-006-S3"
+              ],
+              "rank_of_expected": 15,
+              "top_score": 0.21368637020271547,
+              "margin": 0.01097304056384757,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q015",
+              "category": "paraphrase",
+              "question": "What percent off do charities get?",
+              "expected_sections": [
+                "POL-BILL-006-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-005-S2",
+                "POL-DATA-006-S3",
+                "POL-BILL-006-S1"
+              ],
+              "rank_of_expected": 3,
+              "top_score": 0.18507800957660264,
+              "margin": 0.0270399260525013,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q017",
+              "category": "paraphrase",
+              "question": "Do we take wire payments?",
+              "expected_sections": [
+                "POL-BILL-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-007-S3",
+                "POL-BILL-003-S1",
+                "POL-BILL-007-S1"
+              ],
+              "rank_of_expected": 3,
+              "top_score": 0.2504140616784585,
+              "margin": 0.07987781488581092,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q020",
+              "category": "paraphrase",
+              "question": "How many wrong password tries before someone gets locked out?",
+              "expected_sections": [
+                "POL-ACCT-001-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-001-S2",
+                "POL-ACCT-001-S3",
+                "POL-ACCT-001-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.20689101370156177,
+              "margin": 0.046408092434086445,
+              "n_terms": 8,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q021",
+              "category": "direct",
+              "question": "What is the minimum length for a password?",
+              "expected_sections": [
+                "POL-ACCT-001-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-001-S3",
+                "POL-ACCT-001-S1",
+                "POL-ACCT-001-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.21803280100240127,
+              "margin": 0.07642092947566456,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q026",
+              "category": "paraphrase",
+              "question": "Do read-only people take up a paid seat?",
+              "expected_sections": [
+                "POL-ACCT-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-005-S1",
+                "POL-PROD-006-S1",
+                "POL-BILL-003-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.22714488055932752,
+              "margin": 0.039175613298994744,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q030",
+              "category": "paraphrase",
+              "question": "How does someone switch the email address on their login?",
+              "expected_sections": [
+                "POL-ACCT-007-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-ACCT-007-S1",
+                "POL-ACCT-007-S3",
+                "POL-DATA-004-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.23473143675684705,
+              "margin": 0.03817760414923649,
+              "n_terms": 5,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q034",
+              "category": "paraphrase",
+              "question": "An admin deleted a project by mistake three weeks ago, can they bring it back themselves?",
+              "expected_sections": [
+                "POL-DATA-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-DATA-003-S1",
+                "POL-DATA-003-S2",
+                "POL-ACCT-004-S1"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.2351657646109977,
+              "margin": 0.0987059758806216,
+              "n_terms": 10,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q036",
+              "category": "paraphrase",
+              "question": "Which countries can workspace data be hosted in?",
+              "expected_sections": [
+                "POL-DATA-005-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-DATA-005-S1",
+                "POL-ACCT-004-S2",
+                "POL-DATA-005-S3"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.21368689695916687,
+              "margin": 0.0677648126264346,
+              "n_terms": 4,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q038",
+              "category": "paraphrase",
+              "question": "What happens when a team runs out of storage space?",
+              "expected_sections": [
+                "POL-DATA-006-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-DATA-006-S2",
+                "POL-DATA-006-S3",
+                "POL-BILL-005-S2"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.2513570414610958,
+              "margin": 0.12381710876105992,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q042",
+              "category": "paraphrase",
+              "question": "How much do we pay researchers who find a security hole?",
+              "expected_sections": [
+                "POL-SEC-003-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SEC-003-S1",
+                "POL-SEC-003-S3",
+                "POL-SEC-001-S3"
+              ],
+              "rank_of_expected": 56,
+              "top_score": 0.23134257292014307,
+              "margin": 0.12110410328410974,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q051",
+              "category": "paraphrase",
+              "question": "What makes a ticket a P1?",
+              "expected_sections": [
+                "POL-SUP-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-006-S3",
+                "POL-SEC-004-S3",
+                "POL-SUP-003-S3"
+              ],
+              "rank_of_expected": 11,
+              "top_score": 0.2108008208141518,
+              "margin": 0.05754237195428255,
+              "n_terms": 3,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q055",
+              "category": "paraphrase",
+              "question": "What response does the API give when you send too many requests?",
+              "expected_sections": [
+                "POL-PROD-001-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-SUP-002-S2",
+                "POL-PROD-001-S2",
+                "POL-DATA-004-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.2209238481885083,
+              "margin": 0.007005486765629149,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q062",
+              "category": "paraphrase",
+              "question": "Can a private onboarding session be moved to another day?",
+              "expected_sections": [
+                "POL-PROD-008-S3"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "answer",
+              "reason": "confident_match",
+              "cited": "POL-PROD-008-S2",
+              "top3": [
+                "POL-PROD-008-S2",
+                "POL-PROD-008-S3",
+                "POL-PROD-008-S1"
+              ],
+              "rank_of_expected": 2,
+              "top_score": 0.49385703866226294,
+              "margin": 0.3357631172246841,
+              "n_terms": 6,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": false,
+              "correct": false
+            },
+            {
+              "id": "Q088",
+              "category": "typo",
+              "question": "mobil app minimum ios version",
+              "expected_sections": [
+                "POL-PROD-004-S2"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-PROD-004-S2",
+                "POL-PROD-004-S1",
+                "POL-PROD-004-S3"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.22773239064986045,
+              "margin": 0.13871571497955693,
+              "n_terms": 5,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            },
+            {
+              "id": "Q110",
+              "category": "regional",
+              "question": "A customer in Ireland asks how often a failed payment is retried",
+              "expected_sections": [
+                "POL-BILL-003-S1"
+              ],
+              "expect_abstain": false,
+              "expect_retired_notice": false,
+              "outcome": "clarification",
+              "reason": "no_strong_match",
+              "cited": null,
+              "top3": [
+                "POL-BILL-003-S1",
+                "POL-BILL-003-S2",
+                "POL-PROD-002-S2"
+              ],
+              "rank_of_expected": 1,
+              "top_score": 0.2596076800494663,
+              "margin": 0.04761310404284952,
+              "n_terms": 7,
+              "retired_notice": false,
+              "searched_as": null,
+              "top1_is_expected": true,
+              "correct": false
+            }
+          ]
+        },
+        "short_probe": {
+          "overall": {
+            "n": 26,
+            "n_answerable": 18,
+            "n_should_abstain": 8,
+            "recall_at_3": 1.0,
+            "mrr": 1.0,
+            "citation_correct": 0.7778,
+            "citation_precision_when_answered": 1.0,
+            "abstained_when_should_answer": 4,
+            "unnecessary_abstentions": 4,
+            "wrong_section_cited": 0,
+            "answered_when_should_abstain": 0,
+            "false_abstain_rate": 0.2222,
+            "false_answer_rate": 0.0,
+            "end_to_end_accuracy": 0.8462,
+            "retired_notice_recall": null,
+            "retired_notice_false_alarms": 1
+          }
+        }
+      }
+    }
+  },
+  "cost_curve": {
+    "system": "hybrid_embed",
+    "chosen_min_score": 0.34,
+    "other_thresholds": {
+      "min_score": 0.34,
+      "min_margin": 0.04,
+      "stale_delta": 0.0,
+      "min_terms": 2,
+      "short_min_score": 0.36,
+      "short_min_margin": 0.22
+    },
+    "lowest_cost_min_score_by_ratio": {
+      "1.0": 0.34,
+      "2.0": 0.34,
+      "3.0": 0.34
+    },
+    "points": [
+      {
+        "min_score": 0.1,
+        "wrong_answers": 11,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.8267
+      },
+      {
+        "min_score": 0.12,
+        "wrong_answers": 11,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.8267
+      },
+      {
+        "min_score": 0.14,
+        "wrong_answers": 11,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.8267
+      },
+      {
+        "min_score": 0.16,
+        "wrong_answers": 11,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.8267
+      },
+      {
+        "min_score": 0.18,
+        "wrong_answers": 11,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.8267
+      },
+      {
+        "min_score": 0.2,
+        "wrong_answers": 10,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.84
+      },
+      {
+        "min_score": 0.22,
+        "wrong_answers": 10,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.84
+      },
+      {
+        "min_score": 0.24,
+        "wrong_answers": 9,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.8533
+      },
+      {
+        "min_score": 0.26,
+        "wrong_answers": 9,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.8533
+      },
+      {
+        "min_score": 0.28,
+        "wrong_answers": 9,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.8533
+      },
+      {
+        "min_score": 0.3,
+        "wrong_answers": 9,
+        "abstained_when_should_answer": 2,
+        "end_to_end_accuracy": 0.8533
+      },
+      {
+        "min_score": 0.32,
+        "wrong_answers": 6,
+        "abstained_when_should_answer": 4,
+        "end_to_end_accuracy": 0.8667
+      },
+      {
+        "min_score": 0.34,
+        "wrong_answers": 4,
+        "abstained_when_should_answer": 5,
+        "end_to_end_accuracy": 0.88
+      },
+      {
+        "min_score": 0.36,
+        "wrong_answers": 4,
+        "abstained_when_should_answer": 8,
+        "end_to_end_accuracy": 0.84
+      },
+      {
+        "min_score": 0.38,
+        "wrong_answers": 4,
+        "abstained_when_should_answer": 10,
+        "end_to_end_accuracy": 0.8133
+      },
+      {
+        "min_score": 0.4,
+        "wrong_answers": 3,
+        "abstained_when_should_answer": 12,
+        "end_to_end_accuracy": 0.8
+      },
+      {
+        "min_score": 0.42,
+        "wrong_answers": 3,
+        "abstained_when_should_answer": 12,
+        "end_to_end_accuracy": 0.8
+      },
+      {
+        "min_score": 0.44,
+        "wrong_answers": 2,
+        "abstained_when_should_answer": 15,
+        "end_to_end_accuracy": 0.7733
+      },
+      {
+        "min_score": 0.46,
+        "wrong_answers": 2,
+        "abstained_when_should_answer": 17,
+        "end_to_end_accuracy": 0.7467
+      },
+      {
+        "min_score": 0.48,
+        "wrong_answers": 1,
+        "abstained_when_should_answer": 22,
+        "end_to_end_accuracy": 0.6933
+      },
+      {
+        "min_score": 0.5,
+        "wrong_answers": 1,
+        "abstained_when_should_answer": 24,
+        "end_to_end_accuracy": 0.6667
+      },
+      {
+        "min_score": 0.52,
+        "wrong_answers": 0,
+        "abstained_when_should_answer": 25,
+        "end_to_end_accuracy": 0.6667
+      },
+      {
+        "min_score": 0.54,
+        "wrong_answers": 0,
+        "abstained_when_should_answer": 25,
+        "end_to_end_accuracy": 0.6667
+      },
+      {
+        "min_score": 0.56,
+        "wrong_answers": 0,
+        "abstained_when_should_answer": 30,
+        "end_to_end_accuracy": 0.6
+      },
+      {
+        "min_score": 0.58,
+        "wrong_answers": 0,
+        "abstained_when_should_answer": 36,
+        "end_to_end_accuracy": 0.52
+      },
+      {
+        "min_score": 0.6,
+        "wrong_answers": 0,
+        "abstained_when_should_answer": 40,
+        "end_to_end_accuracy": 0.4667
+      },
+      {
+        "min_score": 0.62,
+        "wrong_answers": 0,
+        "abstained_when_should_answer": 43,
+        "end_to_end_accuracy": 0.4267
+      },
+      {
+        "min_score": 0.64,
+        "wrong_answers": 0,
+        "abstained_when_should_answer": 47,
+        "end_to_end_accuracy": 0.3733
+      },
+      {
+        "min_score": 0.66,
+        "wrong_answers": 0,
+        "abstained_when_should_answer": 48,
+        "end_to_end_accuracy": 0.36
+      },
+      {
+        "min_score": 0.68,
+        "wrong_answers": 0,
+        "abstained_when_should_answer": 52,
+        "end_to_end_accuracy": 0.3067
+      },
+      {
+        "min_score": 0.7,
+        "wrong_answers": 0,
+        "abstained_when_should_answer": 53,
+        "end_to_end_accuracy": 0.2933
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "note": "End-to-end ask() latency on the 75 dev questions, code of the baseline configuration and code of the final configuration, measured alternately by scripts/measure_latency.py on the same hardware in the same hour. The frozen test split was not used.",
+  "runs": [
+    {
+      "label": "baseline_run1",
+      "questions": "data/eval/dev.jsonl",
+      "n_questions": 75,
+      "repeats": 3,
+      "measured": "SupportDeskEngine.ask() end to end, in process, query caches cleared before every call",
+      "conditions": {
+        "python": "3.12.3",
+        "cpu_count": 4,
+        "load_average_before": [
+          1.12,
+          1.21,
+          1.51
+        ],
+        "load_average_after": [
+          1.15,
+          1.21,
+          1.5
+        ]
+      },
+      "systems": {
+        "hybrid_embed": {
+          "calls": 225,
+          "p50_ms": 78.1,
+          "p95_ms": 166.11,
+          "mean_ms": 89.65,
+          "max_ms": 204.34
+        },
+        "hybrid_tfidf": {
+          "calls": 225,
+          "p50_ms": 9.18,
+          "p95_ms": 11.42,
+          "mean_ms": 9.28,
+          "max_ms": 14.62
+        }
+      }
+    },
+    {
+      "label": "final_run1",
+      "questions": "data/eval/dev.jsonl",
+      "n_questions": 75,
+      "repeats": 3,
+      "measured": "SupportDeskEngine.ask() end to end, in process, query caches cleared before every call",
+      "conditions": {
+        "python": "3.12.3",
+        "cpu_count": 4,
+        "load_average_before": [
+          2.11,
+          1.43,
+          1.57
+        ],
+        "load_average_after": [
+          1.8,
+          1.4,
+          1.56
+        ]
+      },
+      "systems": {
+        "hybrid_embed": {
+          "calls": 225,
+          "p50_ms": 83.84,
+          "p95_ms": 166.94,
+          "mean_ms": 89.8,
+          "max_ms": 222.62
+        },
+        "hybrid_tfidf": {
+          "calls": 225,
+          "p50_ms": 9.29,
+          "p95_ms": 11.02,
+          "mean_ms": 9.34,
+          "max_ms": 11.92
+        }
+      }
+    },
+    {
+      "label": "baseline_run2",
+      "questions": "data/eval/dev.jsonl",
+      "n_questions": 75,
+      "repeats": 3,
+      "measured": "SupportDeskEngine.ask() end to end, in process, query caches cleared before every call",
+      "conditions": {
+        "python": "3.12.3",
+        "cpu_count": 4,
+        "load_average_before": [
+          1.95,
+          1.48,
+          1.58
+        ],
+        "load_average_after": [
+          1.86,
+          1.5,
+          1.58
+        ]
+      },
+      "systems": {
+        "hybrid_embed": {
+          "calls": 225,
+          "p50_ms": 83.91,
+          "p95_ms": 167.29,
+          "mean_ms": 91.34,
+          "max_ms": 215.28
+        },
+        "hybrid_tfidf": {
+          "calls": 225,
+          "p50_ms": 9.56,
+          "p95_ms": 20.21,
+          "mean_ms": 10.7,
+          "max_ms": 36.52
+        }
+      }
+    },
+    {
+      "label": "final_run2",
+      "questions": "data/eval/dev.jsonl",
+      "n_questions": 75,
+      "repeats": 3,
+      "measured": "SupportDeskEngine.ask() end to end, in process, query caches cleared before every call",
+      "conditions": {
+        "python": "3.12.3",
+        "cpu_count": 4,
+        "load_average_before": [
+          1.52,
+          1.45,
+          1.56
+        ],
+        "load_average_after": [
+          1.45,
+          1.44,
+          1.55
+        ]
+      },
+      "systems": {
+        "hybrid_embed": {
+          "calls": 225,
+          "p50_ms": 78.29,
+          "p95_ms": 182.0,
+          "mean_ms": 89.9,
+          "max_ms": 202.48
+        },
+        "hybrid_tfidf": {
+          "calls": 225,
+          "p50_ms": 9.58,
+          "p95_ms": 12.08,
+          "mean_ms": 9.73,
+          "max_ms": 17.05
+        }
+      }
+    }
+  ]
+}
